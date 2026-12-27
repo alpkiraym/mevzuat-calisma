@@ -1,0 +1,9 @@
+# Mevzuat çalışma defteri
+
+Telefon ve tablette çalışan statik bir çalışma sitesi: on haftalık program, aralıklı tekrar kartları, çoktan seçmeli sorular ve kompozisyon defteri.
+
+- `veri.js`: kartlar, sorular ve program. İçerik yalnızca buradan değişir.
+- `uygulama.js`, `stil.css`, `index.html`: uygulama.
+- Kurulum ve derleme yok. GitHub Pages `main` dalının kökünden yayımlar.
+
+İlerleme kaydı depoya yazılmaz, kullananın tarayıcısında durur. Kanun maddeleri 27.12.2026 tarihinde mevzuat.gov.tr'deki metinlerden kontrol edildi; resmî metin yerine geçmez.
