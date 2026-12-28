@@ -81,7 +81,6 @@ function sayfaBugun() {
   (p.is ? `<div class="bar" role="img" aria-label="${top} dakikanın ${yap} dakikası tamam"><i style="width:${100 * yap / top}%"></i></div><p class="not">${yap} / ${top} dakika tamamlandı</p>` +
     p.is.map(([i, ad, ac, dk]) => `<label class="is${S.g[k + i]?.[0] ? " bitti" : ""}"><input type="checkbox" id="is-${i}" data-is="${k + i}"${S.g[k + i]?.[0] ? " checked" : ""}><span><b>${yaz(ad)}</b>${yaz(ac)}</span><i>${dk} dk</i></label>`).join("") : "") +
   `<div class="sira"><a class="dugme" href="#kartlar">${b ? b + " kartın tekrarı geldi" : "Kart çalış"}</a>${p.is ? (p.H.y ? `<a class="dugme ince" href="${YONETMELIK}">Yönetmelik metinleri</a>` : `<a class="dugme ince" href="${MEVZUAT + DERSLER[p.ders].no}">${kac(DERSLER[p.ders].kisa)} metnini aç</a>`) + `<button class="ince" id="coz">${p.g === 6 ? "Teste başla" : "Soru çöz"}</button>` : ""}</div>` +
-  (p.is && p.H.y ? `<p class="not">Bu haftanın yönetmelikleri için kart ve soru henüz yok. 633 kartlarıyla tekrar yapabilirsiniz.</p>` : "") +
   `<h2>On haftalık program</h2><table><tbody>${HAFTALAR.map((H, i) => { const x = ekle(baslangic(), 7 * i); return `<tr${p.h === i ? ' class="simdi"' : ""}><td>${x.getDate()} ${AYLAR[x.getMonth()].slice(0, 3)}</td><td>${kac(H.ad)}</td></tr>`; }).join("")}</tbody></table>`;
   $("once").onclick = () => { gosterilen = ekle(d, -1); ciz(); };
   $("sonra").onclick = () => { gosterilen = ekle(d, 1); ciz(); };
@@ -134,7 +133,7 @@ function sayfaSorular() {
   <h2>Hangi sorular?</h2><div class="sec">${rad("mod", "karisik", `Karışık (${h.length})`, sMod === "karisik")}${rad("mod", "yanlis", `Yanlışlarım (${y.length})`, sMod === "yanlis")}</div>
   <h2>Kaç soru?</h2><div class="sec">${[10, 20, 40].map(n => rad("adet", n, n, sAdet === n)).join("")}</div>
   <div class="sira"><button id="basla"${(sMod === "yanlis" ? y : h).length ? "" : " disabled"}>Başla</button></div>
-  <p class="not">Sorular gerçek sınavdan alınmadı. Kanun soruları 27 Aralık 2026'daki güncel metne göre yazıldı.</p>`;
+  <p class="not">Sorular gerçek sınavdan alınmadı. Mevzuat soruları 28 Aralık 2026'daki güncel metne göre yazıldı.</p>`;
   ana.querySelectorAll("input").forEach(c => c.onchange = () => { sSec = secili("sd"); sMod = document.querySelector("[name=mod]:checked").value; sAdet = +document.querySelector("[name=adet]:checked").value; const i = c.id; sayfaSorular(); $(i).focus(); });
   // Önce hiç çözülmemişler, sonra diğerleri
   $("basla").onclick = () => { const l = karistir(sMod === "yanlis" ? y : h).sort((a, b) => !!S.q[a.id] - !!S.q[b.id]).slice(0, sAdet); T = { l: karistir(l).map(q => ({ q, s: karistir([0, 1, 2, 3]) })), i: 0, c: [], v: null }; soruCiz(); };
