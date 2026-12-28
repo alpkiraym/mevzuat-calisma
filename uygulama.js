@@ -4,7 +4,9 @@ const GUN = 864e5, ARALIK = [0, 1, 3, 7, 14, 30], ANAHTAR = "mevzuat-defteri";
 const AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
 const GUNLER = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
 const kac = s => String(s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
-const yaz = s => kac(s).replace(/[\u0600-\u06FF][\u0600-\u06FF .،؟]*[\u0600-\u06FF]|[\u0600-\u06FF]/g, a => `<span class="ar" lang="ar" dir="rtl">${a}</span>`);
+const yaz = s => kac(s).replace(/(?:\.{5} )?[\u0600-\u06FF](?:[\u0600-\u06FF .،؟]*[\u0600-\u06FF])?(?: \.{5})?/g, a => `<span class="ar" lang="ar" dir="rtl">${a}</span>`);
+// Soru kökündeki olumsuz yüklem gözden kaçmasın diye altı çizilir; kayıtlı soru metni değişmez.
+const kok = s => yaz(s).replace(/((?<![\p{L}])(?:yer |uygun )?(?:değildir|yoktur|yanlıştır|\p{L}+(?:maz|mez))) ?\?$/u, "<u><strong>$1</strong></u>?");
 const kimlik = s => { let h = 5381; for (const c of s) h = (h * 33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
 const karistir = a => { a = [...a]; for (let i = a.length; i > 1;) { const j = Math.random() * i-- | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const satir = (o, f) => Object.entries(o).flatMap(([d, v]) => v.trim().split("\n").map(r => f(d, r.split("|"))));
@@ -57,8 +59,8 @@ function plan(d) {
   const h = n / 7 | 0, g = n % 7, H = HAFTALAR[h];
   const p = { n, h, g, H };
   p.is = g === 6
-    ? [["y", "Kompozisyon", KONULAR[h], 90], ["t", h === 8 ? "İlk deneme ve yanlışların analizi" : "Haftanın testi ve yanlışların analizi", "Haftanın derslerinden soru çözün, yanlışları deftere yazın.", 90]]
-    : [["m", H.g[g], "Maddeyi okuyun, kapatıp özetini kendi cümlenizle yazın.", 100], ["a", "Arapça", g % 2 ? "Dil bilgisi" : "Metin çevirisi", 40], ["s", "Sözlü dersi", "Tilavet ve meal, ardından " + SOZLU[g].replace(/^T(?=efsir)/, "t").replace(/^[HFAS]/, c => c.toLowerCase()) + ".", 30], ["r", "Kaynaksız hatırlama", "Önceki günün maddelerini bakmadan söyleyin, sonra kartları çevirin.", 10]];
+    ? [["y", "Kompozisyon", KONULAR[h] + (h ? "" : " Bu konuyu yeniden yazın.") + " 60 dakika yazın, 30 dakika düzeltin.", 90], ["t", h === 8 ? "İlk deneme ve yanlışların analizi" : "Test ve yanlışların analizi", "Bu haftanın ve önceki haftaların derslerinden soru çözün, yanlışları deftere yazın.", 90]]
+    : [["m", H.g[g], "Maddeyi okuyun, kapatıp özetini kendi cümlenizle yazın.", 110], ["a", "Arapça", g % 2 ? "Dil bilgisi" : "Metin çevirisi", 20], ["s", "Sözlü dersi", "Tilavet ve meal, ardından " + SOZLU[g][h % SOZLU[g].length].replace(/^[A-ZİŞ](?!ürk)/, c => c.toLocaleLowerCase("tr")) + ".", 30], ["r", "Kaynaksız hatırlama", "Önceki günün maddelerini bakmadan söyleyin, sonra kartları çevirin.", 20]];
   p.ders = g === 6 ? H.k : H.kd ? H.kd[g] : H.k;
   return p;
 }
@@ -85,7 +87,7 @@ function sayfaBugun() {
   $("once").onclick = () => { gosterilen = ekle(d, -1); ciz(); };
   $("sonra").onclick = () => { gosterilen = ekle(d, 1); ciz(); };
   if ($("don")) $("don").onclick = () => { gosterilen = null; ciz(); };
-  if ($("coz")) $("coz").onclick = () => { const ds = new Set(p.g === 6 ? (p.H.kd || [p.H.k]) : [p.ders]); if (p.g === 6) { ds.add("AR"); ds.add("DIN"); } sSec = [...ds]; T = null; location.hash = "sorular"; };
+  if ($("coz")) $("coz").onclick = () => { const ds = new Set(p.g === 6 ? HAFTALAR.slice(0, p.h + 1).flatMap(H => H.kd || [H.k]) : [p.ders]); if (p.g === 6) { ds.add("AR"); ds.add("DIN"); } sSec = [...ds]; T = null; location.hash = "sorular"; };
   ana.querySelectorAll("[data-is]").forEach(c => c.onchange = () => { koy("g", c.dataset.is, c.checked ? 1 : 0); const o = c.id; sayfaBugun(); $(o).focus(); });
 }
 
@@ -124,6 +126,13 @@ function kartCiz() {
 // ---- Sorular ----
 let sSec = [], sMod = "karisik", sAdet = 10, T = null;
 const yanlislar = d => sorular.filter(q => d.includes(q.d) && S.q[q.id] && !S.q[q.id][0]);
+// Mevzuatla birlikte seçilince Arapça ve dinî bilgiler testin en çok %15'er payını alır, sayıları çok diye mevzuatı bastırmaz.
+function paylastir(l, n) {
+  const ek = ["AR", "DIN"], mevzuat = l.filter(q => !ek.includes(q.d));
+  if (!mevzuat.length) return l;
+  const pay = ek.map(d => l.filter(q => q.d === d)), k = Math.round(n * 0.15);
+  return [...pay.flatMap(p => p.slice(0, k)), ...mevzuat, ...pay.flatMap(p => p.slice(k))];
+}
 function sayfaSorular() {
   if (T) return soruCiz();
   const d = adlar(sSec), h = sorular.filter(q => d.includes(q.d)), y = yanlislar(d);
@@ -133,10 +142,10 @@ function sayfaSorular() {
   <h2>Hangi sorular?</h2><div class="sec">${rad("mod", "karisik", `Karışık (${h.length})`, sMod === "karisik")}${rad("mod", "yanlis", `Yanlışlarım (${y.length})`, sMod === "yanlis")}</div>
   <h2>Kaç soru?</h2><div class="sec">${[10, 20, 40].map(n => rad("adet", n, n, sAdet === n)).join("")}</div>
   <div class="sira"><button id="basla"${(sMod === "yanlis" ? y : h).length ? "" : " disabled"}>Başla</button></div>
-  <p class="not">Sorular gerçek sınavdan alınmadı. Mevzuat soruları 28 Aralık 2026'daki güncel metne göre yazıldı.</p>`;
+  <p class="not">Sorular gerçek sınavdan alınmadı. Mevzuat soruları 28 Aralık 2026'daki güncel metne göre, Arapça ve dinî bilgiler ders notlarından ve genel bilgiden yazıldı.</p>`;
   ana.querySelectorAll("input").forEach(c => c.onchange = () => { sSec = secili("sd"); sMod = document.querySelector("[name=mod]:checked").value; sAdet = +document.querySelector("[name=adet]:checked").value; const i = c.id; sayfaSorular(); $(i).focus(); });
   // Önce hiç çözülmemişler, sonra diğerleri
-  $("basla").onclick = () => { const l = karistir(sMod === "yanlis" ? y : h).sort((a, b) => !!S.q[a.id] - !!S.q[b.id]).slice(0, sAdet); T = { l: karistir(l).map(q => ({ q, s: karistir([0, 1, 2, 3]) })), i: 0, c: [], v: null }; soruCiz(); };
+  $("basla").onclick = () => { const l = paylastir(karistir(sMod === "yanlis" ? y : h).sort((a, b) => !!S.q[a.id] - !!S.q[b.id]), sAdet).slice(0, sAdet); T = { l: karistir(l).map(q => ({ q, s: karistir([0, 1, 2, 3]) })), i: 0, c: [], v: null }; soruCiz(); };
 }
 function soruCiz() {
   const x = T.l[T.i];
@@ -153,7 +162,7 @@ function soruCiz() {
   }
   const { q, s } = x, v = T.v;
   baslik(kac(DERSLER[q.d].kisa), `Soru ${T.i + 1} / ${T.l.length}`, "");
-  ana.innerHTML = `<div class="kart" style="min-height:0"><p class="s" style="margin:0">${yaz(q.s)}</p></div>` +
+  ana.innerHTML = `<div class="kart" style="min-height:0"><p class="s" style="margin:0">${kok(q.s)}</p></div>` +
   s.map(j => `<button class="o${v !== null ? j === 0 ? " d" : j === v ? " y" : "" : ""}" data-j="${j}"${v !== null ? " disabled" : ""}>${yaz(q.o[j])}</button>`).join("") +
   (v !== null ? `<div class="blok" id="ger" tabindex="-1"><p><span class="${v ? "no" : "ok"}">${v ? "Yanlış." : "Doğru."}</span> ${v ? "Doğru cevap: " + yaz(q.o[0]) + ". " : ""}${yaz(q.n)}</p><p><strong>${kac(kaynak(q))}</strong></p></div><button class="tam" id="ileri">${T.i + 1 < T.l.length ? "Sonraki soru" : "Sonucu gör"}</button>` : "") +
   `<div class="sira"><button class="ince" id="cik">Testi bırak</button></div>`;

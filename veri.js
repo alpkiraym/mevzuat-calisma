@@ -225,7 +225,25 @@ Nahiv|لَمْ ile لَنْ arasındaki fark nedir?|Lem muzariyi cezmeder, geçm
 Nahiv|Beş ismin irabı nasıldır?|أَبٌ ، أَخٌ ، حَمٌ ، فَمٌ ، ذُو. Yâ-i mütekellim dışında bir isme muzaf olunca vavla merfu, elifle mansup, yâ ile mecrur olur.
 Nahiv|Gayr-i munsarif isim cer hâlinde nasıl harekelenir?|Kesre yerine fetha alır, tenvin almaz. Harf-i tarif alır veya muzaf olursa kesre alır.
 Sarf|İf'âl, tef'îl ve müfâale bablarının masdarları nasıldır?|إِفْعَال ، تَفْعِيل ، مُفَاعَلَة
-Sarf|Sülâsî mücerredin ism-i fâil ve ism-i mef'ûl vezinleri nedir?|فَاعِل ve مَفْعُول`,
+Sarf|Sülâsî mücerredin ism-i fâil ve ism-i mef'ûl vezinleri nedir?|فَاعِل ve مَفْعُول
+Nahiv|Mef'ûl çeşitlerini sayın.|Mef'ûlün bih, mutlak, fîh, leh ve meah. Hepsi mansuptur.
+Nahiv|Hâl ile temyiz arasındaki fark nedir?|Hâl, fâil veya mef'ûlün iş sırasındaki durumunu bildirir ve çoğu zaman türemiş kelimedir. Temyiz kapalılığı giderir ve çoğu zaman camid isimdir.
+Nahiv|Sıfat mevsufuna hangi yönlerden uyar?|İrab, sayı, cinsiyet ve belirlilik. Akılsız çoğulun sıfatı tekil müennes gelebilir.
+Nahiv|Cemi müzekker salim ile cemi müennes salimin nasb alameti nedir?|Müzekkerde yâ, müenneste kesre.
+Nahiv|3-10, 11-99 ve 100 sayılarından sonra sayılan nasıl gelir?|3-10: çoğul mecrur. 11-99: tekil mansup. 100 ve 1000: tekil mecrur.
+Nahiv|İzafette muzaftan neler düşer?|Tenvin, tesniye ve cemi nûnu, kural olarak harf-i tarif.
+Nahiv|İki fiili cezmeden edatlardan üçünü sayın.|إِنْ ، مَنْ ، مَا ; ayrıca مَهْمَا ، مَتَى ، أَيْنَمَا
+Nahiv|İstisnada illâdan sonra gelen isim ne zaman kesin mansuptur?|Cümle olumlu ve müstesna minh söylenmişse.
+Sarf|Sülâsî mücerredin altı babını mazi-muzari harekesiyle sayın.|فَعَلَ يَفْعُلُ ، فَعَلَ يَفْعِلُ ، فَعَلَ يَفْعَلُ ، فَعِلَ يَفْعَلُ ، فَعُلَ يَفْعُلُ ، فَعِلَ يَفْعِلُ
+Sarf|İllet harfinin yerine göre fiil çeşitleri nelerdir?|İlk harfte misal, ortada ecvef, sonda nâkıs. İkisi birdense lefîf: ayrıksa mefrûk, bitişikse makrûn.
+Sarf|İnfi'âl, ifti'âl, istif'âl masdar vezinlerini söyleyin.|اِنْفِعَال ، اِفْتِعَال ، اِسْتِفْعَال
+Sarf|Mezid fiilden ism-i fâil ve ism-i mef'ûl nasıl yapılır?|Muzarinin başındaki harf yerine ötreli mîm gelir. Sondan bir önceki harf ism-i fâilde kesre, ism-i mef'ûlde fetha alır.
+Sarf|Tefa''ul ile tefâul bablarının masdarları nedir?|تَفَعُّل ve تَفَاعُل
+Belâgat|Teşbihin dört öğesi nedir?|Müşebbeh, müşebbehün bih, teşbih edatı, vech-i şebeh.
+Belâgat|İstiare ile mecaz-ı mürsel arasındaki fark nedir?|İstiarede ilgi benzerliktir. Mecaz-ı mürselde parça-bütün, yer-halk, sebep-sonuç gibi başka bir ilgi vardır.
+Çeviri|“Şikâyet, soruşturma, savunma, ceza” kelimelerinin Arapçasını söyleyin.|شَكْوَى ، تَحْقِيق ، دِفَاع ، عُقُوبَة
+Çeviri|“Adalet, emanet, ehliyet, sorumluluk” kelimelerinin Arapçasını söyleyin.|عَدَالَة ، أَمَانَة ، أَهْلِيَّة ، مَسْؤُولِيَّة
+Çeviri|إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ (Nahl 90) ne demektir?|Şüphesiz Allah adaleti ve iyilik yapmayı emreder.`,
 DIN: `
 Tefsir|Rivayet tefsiri ile dirayet tefsirini ayırın.|Rivayet: ayeti ayet, hadis ve sahabe-tâbiîn sözüyle açıklar (Taberî). Dirayet: dil, akıl ve ilimlere dayanan içtihatla açıklar (Zemahşerî, Râzî).
 Hadis|Hadis ravisinde aranan iki ana nitelik nedir?|Adalet ve zabt.
@@ -234,7 +252,40 @@ Akaid|Mâtürîdîlik ile Eş'arîliğin kurucularını söyleyin.|Ebû Mansûr 
 Fıkıh|Şer'î delillerin dört aslı nedir?|Kitap, Sünnet, icmâ, kıyas.
 Fıkıh|Kıyasın rükünleri nelerdir?|Asıl, fer', aslın hükmü ve illet.
 Siyer|Bedir, Uhud, Hendek hangi hicrî yıllardadır?|Bedir 2, Uhud 3, Hendek 5.
-Siyer|Akabe biatları kaçıncı nübüvvet yıllarındadır?|Birinci Akabe Biatı 12., ikincisi 13. yılda.`
+Siyer|Akabe biatları kaçıncı nübüvvet yıllarındadır?|Birinci Akabe Biatı 12., ikincisi 13. yılda.
+Kur'an|Kur'an'ın toplanması ile çoğaltılması arasındaki fark nedir?|Hz. Ebû Bekir döneminde Zeyd b. Sâbit iki kapak arasında topladı. Hz. Osman döneminde bu nüsha çoğaltılıp şehirlere gönderildi.
+Tefsir|Mekkî ve Medenî ayırımında esas alınan ölçüt nedir?|Hicret. Önce inenler Mekkî, sonra inenler nerede inerse insin Medenîdir.
+Tefsir|Esbâb-ı nüzûlü bilmek ne sağlar?|Ayeti doğru anlamayı, hükmün hikmetini görmeyi ve yanlış genellemeden kaçınmayı.
+Tefsir|Tefsir ile tevil arasındaki fark nedir?|Tefsir, lafzın kastedilen anlamını delile dayanarak açıklamaktır. Tevil, ihtimalli lafzı bir delille anlamlarından birine yormaktır.
+Hadis|Kütüb-i Sitte hangi eserlerdir?|Buhârî ve Müslim'in Sahih'leri; Ebû Dâvûd, Tirmizî, Nesâî ve İbn Mâce'nin Sünen'leri.
+Hadis|Merfû, mevkuf ve maktû hadis kime aittir?|Merfû Hz. Peygamber'e, mevkuf sahabeye, maktû tâbiîne nispet edilir.
+Hadis|Senedde kopukluğa göre hadis çeşitleri nelerdir?|Muallak: baştan. Mürsel: sahabe tarafından. Munkatı: arada. Mu'dal: peş peşe iki ravi.
+Hadis|Ravinin ta'n sebeplerinden adaletle ilgili olanlardan üçünü sayın.|Yalancılık, yalanla itham, fısk. Ayrıca bid'at ve bilinmezlik.
+Usul|Hanefîlere göre mükellefin fiillerinin hükümleri nelerdir?|Farz, vacip, sünnet veya mendup, mübah, tenzîhen mekruh, tahrîmen mekruh, haram.
+Usul|İstihsan nedir?|Müctehidin, daha güçlü bir gerekçeyle bir meselede açık kıyastan veya genel kuraldan ayrılmasıdır.
+Usul|Zarûriyyât, hâciyyât ve tahsîniyyât ne demektir?|Zarûriyyât vazgeçilmez beş değerin korunması, hâciyyât sıkıntının giderilmesi, tahsîniyyât güzelleştiren ve tamamlayan şeylerdir.
+Usul|Mecelle'nin beş temel kaidesini söyleyin.|İşler maksatlarına göredir. Kesin bilgi şüpheyle kalkmaz. Meşakkat kolaylık getirir. Zarar giderilir. Âdet hakem kılınır.
+Fıkıh|Hanefî mezhebine göre namazın içindeki farzlar nelerdir?|İftitah tekbiri, kıyam, kıraat, rükû, secde, son oturuşta teşehhüt miktarı oturmak.
+Fıkıh|Zekât verilecek sekiz sınıfı sayın (Tevbe 60).|Fakirler, miskinler, zekât memurları, kalpleri ısındırılacaklar, köleler, borçlular, Allah yolunda olanlar, yolda kalmışlar.
+Fıkıh|Hac çeşitleri nelerdir?|İfrâd: yalnız hac. Temettu': umre ve hac ayrı ihramlarla. Kırân: ikisi tek ihramla.
+Akaid|Allah'ın selbî sıfatlarını sayın.|Kıdem, beka, vahdâniyet, muhâlefetün li'l-havâdis, kıyâm bi-nefsihî. Vücûd ise nefsî sıfattır.
+Akaid|Allah'ın sübûtî sıfatlarını sayın.|Hayat, ilim, semi', basar, irade, kudret, kelâm. Mâtürîdîler tekvîni de ekler.
+Akaid|Mu'tezile'nin beş esası nedir?|Tevhid, adalet, va'd ve vaîd, el-menzile beyne'l-menzileteyn, emir bi'l-ma'rûf nehiy ani'l-münker.
+Akaid|Peygamberlerin sıfatları nelerdir?|Sıdk, emanet, fetânet, ismet, tebliğ.
+Siyer|Hicretin 2, 3, 5, 6, 8, 9 ve 10. yıllarının temel olayları nelerdir?|2 Bedir, 3 Uhud, 5 Hendek, 6 Hudeybiye, 8 Mekke'nin fethi, 9 Tebük, 10 Veda Haccı.
+Siyer|Medine Sözleşmesi neyi düzenledi?|Muhacir, ensar ve Yahudi kabilelerinin birlikte yaşama, ortak savunma ve anlaşmazlıkların çözümü esaslarını.
+Tefsir|Ahkâm, dirayet ve işârî tefsirlerden birer örnek verin.|Ahkâm: Cessâs, Ahkâmü'l-Kur'ân. Dirayet: Râzî, Mefâtîhu'l-gayb. İşârî: Kuşeyrî, Letâifü'l-işârât.
+Tefsir|İçkinin yasaklanma aşamalarını ayetleriyle söyleyin.|Nahl 67, Bakara 219, Nisâ 43, Mâide 90-91.
+Tefsir|Denetim ve adaletle ilgili dört ayeti sayın.|Nisâ 58 emanet ve adalet, Nisâ 135 yakını aleyhine de olsa adalet, Mâide 8 kin adaletten ayırmasın, Hucurât 6 haberi araştırma.
+Tefsir|Tefsirde kaynak sırası nedir?|Kur'an, sünnet, sahabe sözü, tâbiîn sözü; ardından dil ve içtihat.
+Hadis|Müdrec, maklûb, muzdarib ve muallel hadisi birer cümleyle tanımlayın.|Müdrec: ravi sözü karışmış. Maklûb: yer değişmiş. Muzdarib: denk rivayetleri çelişen. Muallel: gizli kusurlu.
+Hadis|Hadis öğrenme yollarını sayın.|Semâ, kıraat (arz), icâzet, münâvele, kitâbet, i'lâm, vasiyet, vicâde.
+Hadis|Câmi', sünen, müsned ve mu'cem nasıl düzenlenir?|Câmi': bütün konular. Sünen: fıkıh konuları. Müsned: sahabi ravi. Mu'cem: hoca, sahabi veya belde adları.
+Hadis|Metrûk, münker, şâz ve mevzû arasındaki fark nedir?|Mevzû: uydurma. Metrûk: ravisi yalanla itham edilmiş. Münker: zayıfın güvenilire aykırı rivayeti. Şâz: güvenilirin daha güvenilire aykırı rivayeti.
+Fıkıh|Zâhirü'r-rivâye kitaplarını sayın.|el-Asl (el-Mebsût), el-Câmiu's-sağîr, el-Câmiu'l-kebîr, es-Siyerü's-sağîr, es-Siyerü'l-kebîr, ez-Ziyâdât.
+Fıkıh|Terikede ödeme sırası nedir?|Cenaze masrafları, borçlar, üçte biri aşmayan vasiyet, mirasçıların payları.
+Fıkıh|Kur'an'da belirtilen altı miras payı nedir?|Yarım, dörtte bir, sekizde bir, üçte iki, üçte bir, altıda bir.
+Fıkıh|Ric'î ve bâin talak arasındaki fark nedir?|Ric'îde koca iddet içinde yeni nikâh olmadan dönebilir. Bâinde evlilik hemen sona erer, dönmek için yeni nikâh gerekir.`
 };
 
 const SORULAR = {
@@ -711,7 +762,93 @@ Nahiv|جَاءَ الطُّلَّابُ إِلَّا ..... boşluğuna hangisi g
 Nahiv|صَلَّيْتُ فِي مَسَاجِدَ كَثِيرَةٍ cümlesinde مَسَاجِدَ neden fethalıdır?|Gayr-i munsarif olduğu için|Mef'ûlün bih olduğu için|Hâl olduğu için|Zarf olduğu için|Müntehe'l-cümû vezni; cer hâlinde fetha alır.
 Sarf|اِجْتَمَعَ fiilinin ism-i fâili hangisidir?|مُجْتَمِع|جَامِع|مَجْمُوع|مُجَمِّع|İfti'âl babı.
 Sarf|قَالَ fiilinin emr-i hâzırı (müfred müzekker) hangisidir?|قُلْ|قَلْ|اُقْوُلْ|قِلْ|Ecvef vâvî fiilde illet harfi düşer.
-Çeviri|لَا يَجُوزُ لِلْمُوَظَّفِ أَنْ يَقْبَلَ الْهَدَايَا cümlesinin çevirisi hangisidir?|Memurun hediye kabul etmesi caiz değildir|Memur hediyeleri geri vermiştir|Memurun hediye vermesi uygun değildir|Memura hediye getirmek gerekmez|Kabile-yakbelü: kabul etmek.`,
+Çeviri|لَا يَجُوزُ لِلْمُوَظَّفِ أَنْ يَقْبَلَ الْهَدَايَا cümlesinin çevirisi hangisidir?|Memurun hediye kabul etmesi caiz değildir|Memur hediyeleri geri vermiştir|Memurun hediye vermesi uygun değildir|Memura hediye getirmek gerekmez|Kabile-yakbelü: kabul etmek.
+Nahiv|إِنَّ الْمُعَلِّمِينَ ..... boşluğuna hangisi gelir?|حَاضِرُونَ|حَاضِرِينَ|حَاضِرَيْنِ|حَاضِرًا|İnne'nin haberi merfudur; cemi müzekker salim vavla merfu olur.
+Nahiv|أَصْبَحَ الْعُمَّالُ ..... boşluğuna hangisi gelir?|نَشِيطِينَ|نَشِيطُونَ|نَشِيطَانِ|نَشِيطٌ|Asbaha, kâne'nin kardeşlerindendir. Haberi mansuptur; cemi müzekker salim yâ ile mansup olur.
+Nahiv|Hangisi kâne'nin kardeşlerinden değildir?|لَعَلَّ|ظَلَّ|بَاتَ|مَا زَالَ|Lealle, inne'nin kardeşidir; ismini nasbeder, haberini ref eder.
+Nahiv|لَا رَجُلَ فِي الدَّارِ cümlesindeki لَا hangi türdendir?|Cinsini nefyeden lâ|Nehiy lâ'sı|Atıf harfi olan lâ|Zâid lâ|İnne gibi amel eder. Müfred nekre ismi fetha üzere mebnidir.
+Nahiv|جَاءَ زَيْدٌ رَاكِبًا cümlesinde رَاكِبًا kelimesinin görevi nedir?|Hâl|Temyiz|Sıfat|Mef'ûlün leh|Fâilin iş sırasındaki durumunu bildirir.
+Nahiv|اِشْتَرَيْتُ رِطْلًا زَيْتًا cümlesinde زَيْتًا kelimesinin görevi nedir?|Temyiz|Hâl|Sıfat|Mef'ûlün fîh|Ölçü bildiren kelimedeki kapalılığı giderir.
+Nahiv|وَقَفَ الطُّلَّابُ احْتِرَامًا لِلْأُسْتَاذِ cümlesinde احْتِرَامًا kelimesinin görevi nedir?|Mef'ûlün leh|Mef'ûlün bih|Mef'ûlün meah|Mef'ûlün fîh|İşin yapılış sebebini bildirir: saygı göstermek için.
+Nahiv|سِرْتُ وَالنَّهْرَ cümlesinde النَّهْرَ kelimesinin görevi nedir?|Mef'ûlün meah|Mef'ûlün bih|Mef'ûlün mutlak|Müstesna|Birliktelik bildiren vavdan sonra gelen mansup isimdir: nehir boyunca yürüdüm.
+Nahiv|سَافَرْتُ يَوْمَ الْجُمُعَةِ cümlesinde يَوْمَ kelimesinin görevi nedir?|Mef'ûlün fîh|Mef'ûlün leh|Hâl|Temyiz|İşin zamanını bildirir, zarf da denir.
+Nahiv|يَا ..... اللَّهِ boşluğuna hangisi gelir?|عَبْدَ|عَبْدُ|عَبْدِ|عَبْدٌ|Muzaf olan münada mansuptur.
+Nahiv|يَا مُحَمَّدُ örneğindeki gibi müfred alem münada nasıl irab edilir?|Damme üzere mebni olur|Fetha ile mansup olur|Kesre ile mecrur olur|Sükûn üzere mebni olur|Mahallen mansup sayılır.
+Nahiv|هَذِهِ غُرْفَةُ ..... boşluğuna hangisi gelir?|الْمُعَلِّمِينَ|الْمُعَلِّمُونَ|الْمُعَلِّمُو|مُعَلِّمُونَ|Muzafun ileyh mecrurdur; cemi müzekker salimin cer alameti yâdır.
+Nahiv|مُعَلِّمُونَ kelimesi الْمَدْرَسَة kelimesine muzaf olunca hangi biçimi alır?|مُعَلِّمُو الْمَدْرَسَةِ|مُعَلِّمُونَ الْمَدْرَسَةِ|الْمُعَلِّمُونَ الْمَدْرَسَةِ|مُعَلِّمُونَ الْمَدْرَسَةُ|Muzaftan tenvin, tesniye ve cemi nûnu ile harf-i tarif düşer.
+Nahiv|عِنْدِي خَمْسَةَ عَشَرَ ..... boşluğuna hangisi gelir?|كِتَابًا|كِتَابٍ|كُتُبٍ|كُتُبًا|11-99 arasında sayılan tekil ve mansup gelir.
+Nahiv|فِي الْمَكْتَبَةِ مِائَةُ ..... boşluğuna hangisi gelir?|كِتَابٍ|كِتَابًا|كُتُبٍ|كُتُبًا|Yüz ve binden sonra sayılan tekil ve mecrur gelir.
+Nahiv|..... الْمُوَظَّفُونَ إِلَى الْعَمَلِ boşluğuna hangisi gelir?|حَضَرَ|حَضَرُوا|حَضَرَا|حَضَرْنَ|Fâil açık isim olunca fiil ondan önce tekil gelir.
+Nahiv|الْمُوَظَّفُونَ لَمْ ..... boşluğuna hangisi gelir?|يَتَأَخَّرُوا|يَتَأَخَّرُونَ|يَتَأَخَّرْ|يَتَأَخَّرُ|Ef'âl-i hamse, nûnun düşmesiyle cezmedilir.
+Nahiv|Ef'âl-i hamse merfu iken alameti nedir?|Nûnun bulunması|Açık damme|Gizli damme|Vavın düşmesi|Nasb ve cezimde bu nûn düşer: يَكْتُبُونَ ، لَنْ يَكْتُبُوا
+Nahiv|إِنْ تَجْتَهِدْ ..... boşluğuna hangisi gelir?|تَنْجَحْ|تَنْجَحُ|تَنْجَحَ|تَنْجَحِينَ|İn, hem şart fiilini hem cevap fiilini cezmeder.
+Nahiv|Hangisi muzari fiili cezmeder?|لَمَّا|كَيْ|أَنْ|لَنْ|Diğerleri nasbeder. Lemmâ “henüz ...madı” anlamı verir.
+Nahiv|أَكْرَمَ زَيْدٌ عَمْرًا cümlesinin meçhulü hangisidir?|أُكْرِمَ عَمْرٌو|أُكْرِمَ زَيْدٌ|أُكْرِمَ عَمْرًا|أَكْرَمَ عَمْرٌو|Fâil düşer, mef'ûlün bih nâib-i fâil olarak merfu olur.
+Nahiv|نِعْمَ الرَّجُلُ زَيْدٌ cümlesinde زَيْدٌ kelimesine ne denir?|Mahsus bi'l-medh|Mef'ûlün mutlak|Nâib-i fâil|Temyiz|Övülen kişidir. Ni'me'nin fâili الرَّجُلُ kelimesidir.
+Nahiv|مَا أَجْمَلَ السَّمَاءَ cümlesi neyi ifade eder?|Şaşma ve hayranlık|Olumsuzluk|Yasaklama|Karşılaştırma|Teaccüb kalıbıdır: Gökyüzü ne kadar güzel!
+Nahiv|قَرَأْتُ كِتَابَيْنِ ..... boşluğuna hangisi gelir?|مُفِيدَيْنِ|مُفِيدَانِ|مُفِيدِينَ|مُفِيدًا|Sıfat mevsufuna irab, sayı, cinsiyet ve belirlilikte uyar.
+Nahiv|هَذِهِ كُتُبٌ ..... boşluğuna hangisi gelir?|مُفِيدَةٌ|مُفِيدُونَ|مُفِيدٌ|مُفِيدَةً|Akılsız varlıkların çoğulu tekil müennes kabul edilir.
+Nahiv|ذَهَبَ أَخُوكَ cümlesinde أَخُوكَ kelimesinin ref alameti nedir?|Vav|Damme|Elif|Nûnun bulunması|Beş isimdendir; yâ-i mütekellim dışında bir kelimeye muzaf olunca vavla merfu olur.
+Nahiv|حَضَرَ الطُّلَّابُ كُلُّهُمْ cümlesinde كُلُّهُمْ kelimesinin görevi nedir?|Tekid|Sıfat|Hâl|Haber|Manevî tekiddir, tekid ettiği kelimenin irabına uyar.
+Nahiv|Hangisi murebdir?|كِتَابٌ|هَؤُلَاءِ|الَّذِينَ|أَيْنَ|İşaret isimleri, ism-i mevsuller ve soru isimlerinin çoğu mebnidir.
+Nahiv|رَأَيْتُ ..... boşluğuna hangisi gelir?|الْمُسْلِمَاتِ|الْمُسْلِمَاتَ|الْمُسْلِمَاتُ|مُسْلِمَاتٌ|Cemi müennes salim, fetha yerine kesre ile mansup olur.
+Nahiv|مَا هَذَا بَشَرًا (Yûsuf 31) ifadesinde بَشَرًا neden mansuptur?|Leyse gibi amel eden mâ'nın haberi olduğu için|Hâl olduğu için|Temyiz olduğu için|Gizli bir fiilin mef'ûlü olduğu için|Hicaz lehçesinde mâ, leyse gibi haberini nasbeder.
+Nahiv|إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ hadisinde الْأَعْمَالُ neden merfudur?|Mâ, inne'nin amelini engellediği için|İnne'nin haberi olduğu için|Gizli bir fiilin fâili olduğu için|İnne ismini ref ettiği için|Mâ-i kâffe inne'nin amelini durdurur, sonrası mübteda olur.
+Nahiv|جَاءَتِ الْمُعَلِّمَةُ ..... تُدَرِّسُ الْقُرْآنَ boşluğuna hangisi gelir?|الَّتِي|الَّذِي|اللَّتَانِ|اللَّاتِي|İsm-i mevsul, tekil müennes kelimeye uyar.
+Nahiv|نَجَحَ الطُّلَّابُ غَيْرَ ..... boşluğuna hangisi gelir?|خَالِدٍ|خَالِدًا|خَالِدٌ|خَالِدُ|Gayr'dan sonra gelen müstesna, muzafun ileyh olarak mecrurdur.
+Nahiv|فِي الْمَسْجِدِ إِمَامٌ cümlesinde إِمَامٌ kelimesinin görevi nedir?|Sona alınmış mübteda|Haber|Fâil|Sıfat|Mübteda nekre, haber harf-i cerli olunca haber öne geçer.
+Sarf|وَعَدَ fiilinin muzarisi hangisidir?|يَعِدُ|يَوْعِدُ|يُوعَدُ|يَعُودُ|Misal vâvî fiilde bu babda vav düşer.
+Sarf|وَعَدَ gibi ilk harfi illetli fiile ne denir?|Misal|Ecvef|Nâkıs|Mehmûz|Orta harfi illetli ise ecvef, son harfi illetli ise nâkıs olur.
+Sarf|رَمَى gibi son harfi illetli fiile ne denir?|Nâkıs|Ecvef|Misal|Muzaaf|Ecvefe örnek قَالَ ، misale örnek وَعَدَ
+Sarf|وَقَى gibi ilk ve son harfi illetli fiile ne denir?|Lefîf-i mefrûk|Lefîf-i makrûn|Ecvef|Muzaaf|İki illet harfi yan yana ise makrûn olur: طَوَى
+Sarf|رَدَّ fiilinin “geri verdim” anlamındaki çekimi hangisidir?|رَدَدْتُ|رَدَّتُ|رَدْتُ|رَدَّيْتُ|Muzaaf fiilde harekeli ref zamiri gelince idgam açılır.
+Sarf|بَاعَ fiilinin “sattım” anlamındaki çekimi hangisidir?|بِعْتُ|بُعْتُ|بَاعْتُ|بَيَعْتُ|Ecvef yâî fiilde illet harfi düşer, ilk harf kesre alır.
+Sarf|دَعَا fiilinin “onlar çağırıyorlar” (müzekker) anlamındaki çekimi hangisidir?|يَدْعُونَ|يَدْعُوُونَ|يَدْعَوْنَ|يَدْعِينَ|Nâkıs vâvî fiilde kök vavı düşer, kalan vav çoğul zamiridir.
+Sarf|تَعَلَّمَ fiili hangi baptandır?|Tefa''ul|Tef'îl|Tefâul|Müfâale|Masdarı تَعَلُّم
+Sarf|تَعَاوَنَ fiilinin babı en çok hangi anlamı verir?|Karşılıklı yapma|İsteme|Renk ve kusur|Geçişli kılma|Tefâul babı, müşareket bildirir: yardımlaştı.
+Sarf|İstif'âl babının en yaygın anlamı hangisidir?|Talep|Müşareket|Teksir|Renk ve kusur|اِسْتَغْفَرَ bağışlanma diledi demektir.
+Sarf|اِنْكَسَرَ fiili hangi baptandır?|İnfi'âl|İfti'âl|İf'âl|İstif'âl|Mutavaat bildirir: kırdım, kırıldı.
+Sarf|اِحْمَرَّ fiili hangi baptandır?|İf'ilâl|İf'âl|İfti'âl|Tef'îl|Renk ve kusur bildirir: kızardı.
+Sarf|أَرْسَلَ fiilinin ism-i mef'ûlü hangisidir?|مُرْسَل|مُرْسِل|مَرْسُول|رَاسِل|Mezid fiilde muzarinin başı ötreli mîm olur; sondan bir önceki harf ism-i mef'ûlde fetha alır.
+Sarf|Hangisi ism-i âlettir?|مِفْتَاح|مَكْتَب|مَسْجِد|كَاتِب|Mif'âl, ism-i âlet vezinlerindendir. Diğerleri yer ve fâil bildirir.
+Sarf|Hangisi ism-i mekândır?|مَلْعَب|مِبْرَد|لَاعِب|أَكْبَر|Mef'al vezni: oyun yeri.
+Sarf|أَكْبَر kelimesinin müennesi hangisidir?|كُبْرَى|كَبِيرَة|كَبْرَاء|أَكْبَرَة|İsm-i tafdilin müennesi fu'lâ veznindedir.
+Sarf|اِزْدَحَمَ fiili hangi baptandır?|İfti'âl|İnfi'âl|İf'ilâl|İstif'âl|Kökü زحم ; ze harfinden sonra gelen tâ, dâla dönüşmüştür.
+Sarf|زَكَّى fiilinin masdarı hangisidir?|تَزْكِيَة|زَكَاوَة|إِزْكَاء|تَزَكٍّ|Tef'îl babında son harfi illetli fiilin masdarı tef'ile veznindedir.
+Sarf|أَقَامَ fiilinin masdarı hangisidir?|إِقَامَة|قِيَام|تَقْوِيم|اِسْتِقَامَة|İf'âl babındaki ecvef fiilde düşen harfin yerine sona tâ gelir.
+Sarf|جَاهَدَ fiilinin iki masdarı hangisidir?|مُجَاهَدَة ve جِهَاد|تَجْهِيد ve جُهْد|اِجْتِهَاد ve جَهْد|إِجْهَاد ve تَجَاهُد|Müfâale babının masdarları müfâale ve fiâldir.
+Sarf|قِنَا عَذَابَ النَّارِ (Bakara 201) duasındaki emir hangi fiildendir?|وَقَى|قَالَ|قَامَ|لَقِيَ|Lefîf-i mefrûkta iki illet harfi de düşer, emir tek harf kalır: bizi koru.
+Sarf|قَلَم kelimesinin ism-i tasgiri hangisidir?|قُلَيْم|أَقْلَام|قَلَّام|مِقْلَمَة|Üç harfli isim fuayl vezniyle küçültülür.
+Belâgat|إِيَّاكَ نَعْبُدُ ifadesinde mef'ûlün öne alınması hangi anlamı kazandırır?|Yalnızca sana kulluk ederiz|Sana da kulluk ederiz|Sana kulluk edelim mi|Sana kulluk etmiştik|Takdim burada kasr bildirir.
+Belâgat|الْعِلْمُ كَالنُّورِ teşbihinde كَ harfine ne denir?|Teşbih edatı|Müşebbeh|Müşebbehün bih|Vech-i şebeh|Benzeyen ilim, kendisine benzetilen nurdur.
+Belâgat|Teşbih-i beliğde hangi öğeler söylenmez?|Teşbih edatı ve vech-i şebeh|Müşebbeh ve müşebbehün bih|Yalnızca müşebbehün bih|Müşebbeh ve teşbih edatı|Örnek: الْعِلْمُ نُورٌ
+Belâgat|Cömert biri için “külü çok” anlamında كَثِيرُ الرَّمَادِ denmesi hangi sanattır?|Kinaye|Teşbih|Cinas|Tıbak|Külün çokluğu, misafir için çok yemek pişirildiğini anlatır.
+Belâgat|وَاسْأَلِ الْقَرْيَةَ (Yûsuf 82) ifadesinde hangi sanat vardır?|Mecaz-ı mürsel|Teşbih|Tıbak|Cinas|Köy söylenmiş, köy halkı kastedilmiştir.
+Belâgat|يُحْيِي وَيُمِيتُ ifadesindeki sanat hangisidir?|Tıbak|Cinas|Kinaye|Teşbih|Yaşatmak ve öldürmek gibi iki zıt anlam bir arada gelmiştir.
+Belâgat|Hangisi inşâî cümledir?|اُكْتُبِ الدَّرْسَ|كَتَبْتُ الدَّرْسَ|الدَّرْسُ سَهْلٌ|يُكْتَبُ الدَّرْسُ|Emir, nehiy, soru, temenni ve nida inşâdır; doğru veya yalan denemez.
+Ayet|إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ (Fâtır 28) ayetinde fâil hangisidir?|الْعُلَمَاءُ|اللَّهَ|عِبَادِهِ|Gizli zamir|Lafza-i celâl öne geçmiş mef'ûldür: Allah'tan ancak âlim kulları gereğince korkar.
+Ayet|وَاشْتَعَلَ الرَّأْسُ شَيْبًا (Meryem 4) ayetinde شَيْبًا kelimesinin görevi nedir?|Temyiz|Mef'ûlün leh|Mef'ûlün fîh|Mef'ûlün bih|Aslı fâildir: baştaki ak tutuştu.
+Ayet|وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبُّهُ (Bakara 124) ayetinde fâil hangisidir?|رَبُّهُ|إِبْرَاهِيمَ|Gizli zamir|إِذِ|Rabbi İbrahim'i sınadı. Fâil, zamiri mef'ûle döndüğü için sona alınmıştır.
+Ayet|كُتِبَ عَلَيْكُمُ الصِّيَامُ (Bakara 183) ayetinde الصِّيَامُ kelimesinin görevi nedir?|Nâib-i fâil|Fâil|Mübteda|Mef'ûlün bih|Fiil meçhuldür: Oruç size farz kılındı.
+Ayet|وَكَلَّمَ اللَّهُ مُوسَى تَكْلِيمًا (Nisâ 164) ayetinde تَكْلِيمًا kelimesinin görevi nedir?|Mef'ûlün mutlak|Mef'ûlün leh|Temyiz|Hâl|Fiilin kendi masdarıdır, tekid bildirir.
+Ayet|وَكَانَ اللَّهُ غَفُورًا رَحِيمًا ayetinde غَفُورًا neden mansuptur?|Kâne'nin haberi olduğu için|Hâl olduğu için|Temyiz olduğu için|Kâne'nin ismi olduğu için|Lafza-i celâl kâne'nin ismidir ve merfudur.
+Ayet|لِنْتَ لَهُمْ (Âl-i İmrân 159) ifadesindeki fiilin kökü hangisidir?|ل ي ن|ل و ن|ن ي ل|و ل ي|Yumuşak davrandın demektir.
+Ayet|قَدْ أَفْلَحَ الْمُؤْمِنُونَ (Mü'minûn 1) ayetinde قَدْ hangi anlamı verir?|Kesinlik|Azlık|Olumsuzluk|Şart|Mazi fiille tahkik bildirir. Muzariyle çoğu zaman azlık veya ihtimal anlatır.
+Çeviri|إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا (Nisâ 58) ayetinin anlamı hangisidir?|Allah size emanetleri ehline vermenizi emreder|Allah size ailenize karşı güvenilir olmanızı emreder|Allah size emanetleri geri istemenizi emreder|Allah size emanet almaktan kaçınmanızı emreder|Ehl burada emanetin sahibi ve layık olanıdır.
+Çeviri|وَإِذَا حَكَمْتُمْ بَيْنَ النَّاسِ أَنْ تَحْكُمُوا بِالْعَدْلِ (Nisâ 58) ayetinin anlamı hangisidir?|İnsanlar arasında hükmettiğinizde adaletle hükmetmenizi|İnsanlar adaletle hükmettiğinde onlara uymanızı|İnsanlar arasında hüküm vermekten kaçınmanızı|Adil insanların hükmüne başvurmanızı|Ayetin başındaki “emreder” fiiline bağlıdır.
+Çeviri|لَا ضَرَرَ وَلَا ضِرَارَ hadisinin anlamı hangisidir?|Zarar vermek de zarara zararla karşılık vermek de yoktur|Zarar gören, zararı kadar karşılık verebilir|Zarara uğrayan kişi sorumlu değildir|Zararın azı ile çoğu birbirine denktir|Mecelle'nin de kaidelerindendir.
+Çeviri|الْبَيِّنَةُ عَلَى الْمُدَّعِي وَالْيَمِينُ عَلَى مَنْ أَنْكَرَ sözünün anlamı hangisidir?|Delil iddia edene, yemin inkâr edene düşer|Delil inkâr edene, yemin iddia edene düşer|Hem delil hem yemin iddia edene düşer|Delil yoksa iki taraf da yemin eder|İspat yükünü anlatan yargılama kaidesidir.
+Çeviri|كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ hadisinin anlamı hangisidir?|Hepiniz çobansınız ve hepiniz güttüğünüzden sorumlusunuz|Hepiniz yöneticinize itaatten sorumlusunuz|Her yönetici yalnızca kendinden sorumludur|Her toplum layık olduğu yöneticiyi bulur|Râî: gözeten, çoban. Raiyye: gözetilen.
+Çeviri|يَجِبُ عَلَى الْمُفَتِّشِ أَنْ يَكُونَ مُحَايِدًا cümlesinin çevirisi hangisidir?|Müfettişin tarafsız olması gerekir|Müfettişin hazır bulunması gerekir|Müfettiş tarafsız olduğunu söyledi|Müfettişin gizli davranması gerekir|Muhâyid: tarafsız.
+Çeviri|قَدَّمَ الْمُفَتِّشُ تَقْرِيرَهُ قَبْلَ انْتِهَاءِ الْمُدَّةِ cümlesinin çevirisi hangisidir?|Müfettiş raporunu süre bitmeden sundu|Müfettiş raporunu süre bittikten sonra sundu|Müfettiş raporu için ek süre istedi|Müfettişin raporu süre bitmeden geri çevrildi|Kaddeme: sundu. İntihâü'l-müdde: sürenin bitmesi.
+Çeviri|لَا يُعَاقَبُ الْمُوَظَّفُ قَبْلَ أَنْ يُسْمَعَ دِفَاعُهُ cümlesinin çevirisi hangisidir?|Savunması dinlenmeden memura ceza verilmez|Memur savunma yapmazsa ceza almaz|Savunmasını veren memur cezalandırılmaz|Memur savunmasını dinletmek zorundadır|Yuâkabu ve yüsmea fiilleri meçhuldür.
+Çeviri|الْقَرَارُ نَافِذٌ مِنْ تَارِيخِ نَشْرِهِ cümlesinin çevirisi hangisidir?|Karar yayımlandığı tarihten itibaren yürürlüktedir|Karar yazıldığı tarihte iptal edilmiştir|Kararın yayım tarihi henüz belli değildir|Karar yayımlanmadan önce uygulanmıştır|Nâfiz: yürürlükte, geçerli.
+Çeviri|“Müftü camiyi ziyaret etti” cümlesinin Arapçası hangisidir?|زَارَ الْمُفْتِي الْمَسْجِدَ|زَارَ الْمُفْتِيَ الْمَسْجِدُ|يَزُورُ الْمُفْتِي الْمَسْجِدَ|زَارَ الْمُفْتِي الْمَسْجِدُ|Müftî fâildir, dammesi gizlidir. Mescid mef'ûl olarak mansuptur.
+Çeviri|“Memurlar toplantıya gelmeyecekler” cümlesinin Arapçası hangisidir?|لَنْ يَحْضُرَ الْمُوَظَّفُونَ الِاجْتِمَاعَ|لَمْ يَحْضُرِ الْمُوَظَّفُونَ الِاجْتِمَاعَ|مَا حَضَرَ الْمُوَظَّفُونَ الِاجْتِمَاعَ|لَا يَحْضُرِ الْمُوَظَّفُونَ الِاجْتِمَاعَ|Len gelecek zamanı olumsuz yapar.
+Kelime|تَفْتِيش kelimesinin anlamı hangisidir?|Denetim|Savunma|Atama|Açıklama|Müfettiş aynı kökün ism-i fâilidir. Soruşturma için تَحْقِيق kullanılır.
+Kelime|عُقُوبَةٌ تَأْدِيبِيَّةٌ terkibinin anlamı hangisidir?|Disiplin cezası|Para cezası|Eğitim yardımı|Ödül yönetmeliği|Te'dîb: terbiye etme, yola getirme.
+Kelime|إِجَازَةٌ مَرَضِيَّةٌ terkibinin anlamı hangisidir?|Hastalık izni|Hastane ziyareti|Sağlık raporu ücreti|Doğum yardımı|İcâze burada izin demektir.
+Kelime|Memuriyette اِسْتِقَالَة ne demektir?|İstifa|Terfi|Emeklilik|Nakil|Emeklilik için تَقَاعُد ، terfi için تَرْقِيَة kullanılır.`,
 DIN: `
 Tefsir|Kur'an'ın ilk inen ayetleri hangi suredendir?|Alak|Fâtiha|Müddessir|Kalem|Alak suresinin ilk beş ayeti.
 Hadis|Senedin sonunda sahabenin düştüğü, tâbiînin doğrudan Hz. Peygamber'den naklettiği hadise ne denir?|Mürsel|Muallak|Mevkuf|Müdelles|Muallakta senedin baş tarafından ravi düşer.
@@ -720,7 +857,205 @@ Fıkıh|Hanefîlere göre delili zannî olan bağlayıcı emre ne denir?|Vacip|F
 Fıkıh|Zekâtın verileceği sınıflar hangi surede sayılır?|Tevbe|Bakara|Nisâ|Enfâl|Tevbe 60, sekiz sınıf.
 Siyer|Hudeybiye Antlaşması hicretin kaçıncı yılındadır?|6|5|7|8|Miladi 628.
 Siyer|Hz. Peygamber'in vefatında halife seçimi nerede yapıldı?|Benî Sâide sakîfesi|Mescid-i Nebevî|Dârülerkam|Kubâ Mescidi|Hz. Ebû Bekir'e burada biat edildi.
-Akaid|Hangisi sübûtî sıfatlardandır?|İrade|Kıdem|Beka|Vahdaniyet|Diğerleri selbî (tenzihî) sıfatlardır.`
+Akaid|Hangisi sübûtî sıfatlardandır?|İrade|Kıdem|Beka|Vahdaniyet|Diğerleri selbî (tenzihî) sıfatlardır.
+Kur'an|Hangi surenin başında besmele yoktur?|Tevbe|Neml|Enfâl|Mâide|Neml suresinde ise besmele bir de 30. ayetin içinde geçer.
+Kur'an|Kur'an'ın en uzun ayeti hangi konudadır?|Borçlanma ve borcun yazılması|Mirasın paylaştırılması|Orucun hükümleri|Abdest ve teyemmüm|Müdâyene ayeti, Bakara 282.
+Kur'an|Hz. Ebû Bekir döneminde Kur'an'ı toplama işi kime verildi?|Zeyd b. Sâbit|Abdullah b. Mes'ûd|Übey b. Kâ'b|Abdullah b. Abbas|Yemâme'de çok sayıda hafızın şehit olması üzerine toplandı.
+Kur'an|Kur'an hangi halife döneminde çoğaltılıp şehirlere gönderildi?|Hz. Osman|Hz. Ömer|Hz. Ebû Bekir|Hz. Ali|Heyetin başında yine Zeyd b. Sâbit vardı.
+Kur'an|Kur'an metnine hareke işaretlerini ilk koyan kimdir?|Ebü'l-Esved ed-Düelî|Nasr b. Âsım|Haccâc b. Yûsuf|İmam Âsım|Bugünkü hareke biçimi Halîl b. Ahmed'e dayanır.
+Kur'an|Ülkemizde okunan kıraat hangi imam ve ravisine aittir?|Âsım, Hafs rivayeti|Nâfi', Verş rivayeti|Ebû Amr, Dûrî rivayeti|İbn Kesîr, Kunbül rivayeti|Kuzey Afrika'da ise Nâfi' kıraatinin Verş rivayeti yaygındır.
+Tefsir|Bir surenin Medenî sayılmasında en çok kabul gören ölçüt hangisidir?|Hicretten sonra inmesi|Medine şehrinde inmesi|Müminlere hitap etmesi|Hüküm ayeti içermesi|Ölçüt zamandır; hicretten sonra Mekke'de inen ayet de Medenîdir.
+Tefsir|Hangisi Mekkî surelerin özelliklerindendir?|Tevhid ve ahiret konularının öne çıkması|Miras ve ceza hükümlerinin ayrıntılı anlatılması|Münafıkların sıkça anılması|Ehl-i kitapla tartışmaların geniş yer tutması|Mekkî surelerde ayetler çoğunlukla kısadır; hükümler daha çok Medine'de indi.
+Tefsir|Esbâb-ı nüzûl ne demektir?|Ayetlerin inişine sebep olan olay veya sorular|Ayetlerin iniş sırasını gösteren listeler|Ayetlerden çıkarılan hükümlerin gerekçeleri|Surelerin birbiriyle anlam ilişkisi|Vâhidî'nin Esbâbü'n-nüzûl'ü bu alanın bilinen eserlerindendir.
+Tefsir|“İtibar lafzın umumunadır, sebebin hususiliğine değil” kaidesi neyi anlatır?|Belli bir olay için inen ayetin hükmü benzerlerini de kapsar|Ayetin hükmü yalnızca iniş sebebi olan kişiye aittir|İniş sebebi bilinmeyen ayetten hüküm çıkarılamaz|Genel lafızlar her zaman tahsis edilmiş sayılır|Cumhurun görüşüdür.
+Tefsir|Zemahşerî'nin dil ve belagat yönü ağır basan tefsiri hangisidir?|el-Keşşâf|Mefâtîhu'l-gayb|Câmiu'l-beyân|Medârikü't-tenzîl|Zemahşerî itikadda Mu'tezilî, fıkıhta Hanefîdir.
+Tefsir|Taberî'nin rivayet tefsirinin başında gelen eseri hangisidir?|Câmiu'l-beyân|Tefsîru'l-Kur'âni'l-azîm|Envârü't-tenzîl|ed-Dürrü'l-mensûr|Tefsîru'l-Kur'âni'l-azîm İbn Kesîr'in, Envârü't-tenzîl Beydâvî'nindir.
+Tefsir|Hangisi ahkâm tefsiridir?|Cessâs'ın Ahkâmü'l-Kur'ân'ı|Râzî'nin Mefâtîhu'l-gayb'ı|Beydâvî'nin Envârü't-tenzîl'i|Kuşeyrî'nin Letâifü'l-işârât'ı|Letâifü'l-işârât işârî tefsirdir. Kurtubî'nin tefsiri de ahkâm ağırlıklıdır.
+Tefsir|“Hak Dini Kur'an Dili” kimin eseridir?|Elmalılı Muhammed Hamdi Yazır|Ömer Nasuhi Bilmen|Hasan Basri Çantay|Mehmed Vehbi Efendi|Diyanet İşleri Reisliği adına hazırlanmıştır.
+Tefsir|“Tercümânü'l-Kur'ân” diye anılan sahabi kimdir?|Abdullah b. Abbas|Abdullah b. Ömer|Muâz b. Cebel|Zeyd b. Sâbit|Mekke tefsir okulunun öncüsüdür.
+Tefsir|İsrâiliyat ne demektir?|Çoğu Yahudi ve Hristiyan kültüründen tefsire geçen rivayetler|İsrâ suresinin tefsirine dair rivayetler|İsrâ ve mirac olayını anlatan sahih hadisler|İsrailoğullarından söz eden ayetler|Dinin esaslarına aykırı olanlar reddedilir.
+Tefsir|İçki kesin olarak hangi ayetle yasaklandı?|Mâide 90|Bakara 219|Nisâ 43|Nahl 67|Yasak aşamalı geldi; son aşama Mâide 90-91'dir.
+Tefsir|Anlamı açık olup başka yoruma kapalı ayete ne denir?|Muhkem|Müteşâbih|Mensuh|Mücmel|Bu ayrım Âl-i İmrân 7'ye dayanır.
+Tefsir|Bir şer'î hükmün daha sonra gelen şer'î delille kaldırılmasına ne denir?|Nesih|Tahsis|Takyid|Tevil|Kaldıran nâsih, kaldırılan mensuh adını alır.
+Hadis|Hadisi nakleden ravilerin zincirine ne denir?|Sened|Metin|Tarîk-i ta'lîk|Müsned|Metin, senedden sonra gelen asıl sözdür.
+Hadis|Yalan üzere birleşmeleri mümkün olmayan toplulukların her tabakada naklettiği habere ne denir?|Mütevâtir|Meşhur|Azîz|Garîb|Kesin bilgi ifade eder. Diğerleri âhâd haberdir.
+Hadis|Bir tabakada tek ravinin kaldığı hadise ne denir?|Garîb|Azîz|Meşhur|Mütevâtir|Azîzde en az iki, meşhurda en az üç ravi bulunur.
+Hadis|Senedin herhangi bir yerinden peş peşe iki ravinin düştüğü hadise ne denir?|Mu'dal|Mürsel|Müdrec|Mevkuf|Düşen raviler ayrı yerlerdeyse munkatı denir.
+Hadis|Senedin baş tarafından bir veya daha çok ravisi düşen hadise ne denir?|Muallak|Mürsel|Müdelles|Maktû|Mürselde sonda, sahabe tarafında düşme vardır.
+Hadis|Ravinin, görüştüğü hocadan duymadığı hadisi duymuş izlenimi vererek aktarmasına ne denir?|Tedlîs|İdrâc|Tahrîc|İhtilât|Bu hadise müdelles denir.
+Hadis|Uydurulup Hz. Peygamber'e nispet edilen söze ne denir?|Mevzû|Metrûk|Münker|Şâz|Uydurma olduğu belirtilmeden nakledilmesi haramdır.
+Hadis|Güvenilir ravinin kendinden daha güvenilir ravilere aykırı rivayetine ne denir?|Şâz|Mütâbi'|Müdrec|Mu'dal|Zayıf ravinin güvenilire aykırı rivayetine münker denir.
+Hadis|Manası Allah'a, sözü Hz. Peygamber'e ait kabul edilen hadise ne denir?|Kudsî hadis|Merfû hadis|Müsned hadis|Mevkuf hadis|Kur'an'dan farkı: namazda okunmaz, i'câzı yoktur.
+Hadis|En çok hadis rivayet eden sahabi kimdir?|Ebû Hüreyre|Abdullah b. Ömer|Enes b. Mâlik|Hz. Âişe|Binden fazla rivayeti olan sahabilere müksirûn denir.
+Hadis|Hadislerin resmen derlenmesini (tedvin) hangi halife istedi?|Ömer b. Abdülazîz|Hz. Ömer|Hârûnürreşîd|Abdülmelik b. Mervân|Bu işte İbn Şihâb ez-Zührî öne çıkmıştır.
+Hadis|Buhârî ile Müslim'in birlikte rivayet ettiği hadise ne denir?|Müttefekun aleyh|Mütevâtir|Müsned|Müselsel|Sahih hadislerin en üst derecesi sayılır.
+Hadis|el-Muvatta' kimin eseridir?|İmam Mâlik|Ahmed b. Hanbel|İmam Şâfiî|Dârimî|Müsned Ahmed b. Hanbel'indir.
+Hadis|Hasen hadisi sahihten ayıran nedir?|Ravisinin zabtının daha gevşek olması|Senedinde kopukluk bulunması|Ravisinin adil olmaması|Sahabe sözü olması|Diğer şartlarda sahihle aynıdır, onunla da amel edilir.
+Hadis|Hadis ravilerinin güvenilirliğini inceleyen ilme ne denir?|Cerh ve ta'dîl|Garîbü'l-hadîs|Esbâbü vürûdi'l-hadîs|Muhtelifü'l-hadîs|Garîbü'l-hadîs, az bilinen kelimeleri açıklar.
+Usul|Fıkıh usulünün konusu nedir?|Şer'î deliller ve bunlardan hüküm çıkarma yolları|Mükellefin fiillerinin tek tek hükümleri|İman esaslarının aklî ispatı|Ravilerin güvenilirlik dereceleri|Mükellefin fiilleri fıkhın konusudur.
+Usul|Müctehidlerin bir devirde şer'î bir hüküm üzerinde birleşmesine ne denir?|İcmâ|Örf|İstihsan|İstishâb|Bir kısmının açıklayıp diğerlerinin susmasına sükûtî icmâ denir.
+Usul|Şaraptaki sarhoş etme özelliği, kıyasın hangi rüknüdür?|İllet|Asıl|Fer'|Aslın hükmü|Şarap asıl, haramlık hüküm, diğer sarhoş ediciler fer'dir.
+Usul|Aksine delil bulunmadıkça eski durumun devam ettiğini kabul etmeye ne denir?|İstishâb|İstihsan|Istıslâh|Sedd-i zerâi'|Örnek: Abdest aldığını kesin bilenin bozulduğundan şüphe etmesi abdesti bozmaz.
+Usul|Kötülüğe götüren yolun kapatılmasına ne denir?|Sedd-i zerâi'|Maslahat-ı mürsele|Şer'u men kablenâ|İstihsan|Aslında mübah olan şey, haram sonuca götürdüğü için yasaklanır.
+Usul|Nassların ne kabul ne reddettiği yararı esas alarak hüküm vermeye ne denir?|Maslahat-ı mürsele|Kıyas-ı celî|İstishâb|Mefhûm-i muhâlefet|İstıslâh da denir.
+Usul|Sebep, şart ve mâni hangi hüküm türüne girer?|Vaz'î hüküm|Teklifî hüküm|Tahyîrî hüküm|Azîmet|Farz, haram, mübah gibi hükümler teklifîdir.
+Usul|Hanefîlere göre delili zannî olan kesin yasağa ne denir?|Tahrîmen mekruh|Haram|Tenzîhen mekruh|Mübah|Haramın delili kat'îdir; tahrîmen mekruh vacibin karşılığıdır.
+Usul|“Anne babana öf bile deme” (İsrâ 23) ayetinden dövmenin de yasak olduğunun anlaşılması Hanefîlerde hangi delalettir?|Nassın delaleti|Nassın ibaresi|Nassın işareti|Nassın iktizası|Ortak illet, yani eziyet, dili bilen herkesçe anlaşılır.
+Usul|Hangisi zarûriyyâttan sayılan beş temel değerden değildir?|Makamın korunması|Aklın korunması|Neslin korunması|Malın korunması|Beş değer: din, can, akıl, nesil, mal.
+Usul|“Beraat-i zimmet asıldır” kaidesi neyi anlatır?|Aksi ispatlanmadıkça kişi borçsuz ve suçsuz sayılır|Borcunu ödeyen kişiden belge istenmez|Suçunu itiraf eden kişi affedilir|Zimmetine mal geçiren kişi onu öder|Mecelle'nin küllî kaidelerindendir.
+Usul|“Şek ile yakîn zâil olmaz” kaidesi neyi anlatır?|Kesin bilinen şey şüpheyle ortadan kalkmaz|Şüpheli işten uzak durmak farzdır|Kesin bilgi ancak yeminle elde edilir|Şüphe eden kişinin ibadeti geçersizdir|Mecelle'nin 4. maddesidir.
+Fıkıh|Hanefî mezhebine göre guslün farzları hangileridir?|Ağza su vermek, burna su vermek, bütün vücudu yıkamak|Niyet etmek, başı meshetmek, bütün vücudu yıkamak|Besmele çekmek, elleri yıkamak, bütün vücudu yıkamak|Abdest almak, niyet etmek, üç defa yıkanmak|Niyet Hanefîlerde sünnettir.
+Fıkıh|Hanefî mezhebine göre hangisi abdesti bozmaz?|Kadına dokunmak|Yaradan kan akması|Ağız dolusu kusmak|Yan yatarak uyumak|Şâfiîlere göre yabancı kadının tenine dokunmak abdesti bozar.
+Fıkıh|Teyemmümün farzları Hanefîlere göre hangileridir?|Niyet, yüzü mesh, kolları mesh|Niyet, yüzü mesh, ayakları mesh|Besmele, başı mesh, kolları mesh|Niyet, ağza ve burna su vermek|Eller temiz toprağa iki defa vurulur.
+Fıkıh|Hanefî mezhebine göre hangisi namazın vaciplerindendir?|Fâtiha okumak|Kıyamda durmak|Secde etmek|Rükû etmek|Diğerleri farzdır. Kur'an'dan bir miktar okumak farz, Fâtiha okumak vaciptir.
+Fıkıh|Namazda vaciplerden biri unutularak terk edilirse ne gerekir?|Sehiv secdesi|Namazı hemen bozmak|Tilavet secdesi|Hiçbir şey gerekmez|Farz terk edilirse sehiv secdesi yetmez.
+Fıkıh|Hanefî mezhebine göre hangisi vacip değildir?|Teravih namazı|Vitir namazı|Bayram namazı|Kurban kesmek|Teravih sünnet-i müekkededir.
+Fıkıh|Cenaze namazının hükmü nedir?|Farz-ı kifâye|Farz-ı ayın|Vacip|Sünnet-i müekkede|Bir kısım Müslüman kılınca diğerlerinden sorumluluk düşer.
+Fıkıh|Seferî olan kişi hangi namazın farzını kısaltır?|Yatsı|Akşam|Sabah|Cuma|Dört rekâtlı farzlar iki rekât kılınır, diğerleri kısaltılmaz.
+Fıkıh|Altın ve ticaret malında zekât oranı nedir?|Kırkta bir|Onda bir|Yirmide bir|Beşte bir|Öşürde oran onda bir, masrafla sulanan üründe yirmide birdir.
+Fıkıh|Zekâtta altın nisabı bugün yaklaşık kaç gramdır?|80,18|96|61,20|200|Yirmi miskal karşılığıdır. Üzerinden bir kamerî yıl geçmesi gerekir.
+Fıkıh|Hangisine zekât verilmez?|Kişinin kendi babasına|Yoksul kardeşine|Borçlu komşusuna|Yolda kalmış yabancıya|Usul, fürû ve eşe zekât verilmez.
+Fıkıh|Ramazan orucunu özürsüz ve kasten bozmanın kefareti nedir?|Peş peşe iki ay oruç|Peş peşe on gün oruç|Aralıklı otuz gün oruç|Yalnızca bir fitre vermek|Buna gücü yetmeyen altmış yoksulu doyurur. Bozulan gün ayrıca kaza edilir.
+Fıkıh|Hangisi orucu bozmaz?|Unutarak yemek içmek|Kasten ağız dolusu kusmak|Yanlışlıkla su yutmak|İlacı ağızdan almak|Hatırlayınca hemen bırakmak gerekir. Abdest alırken boğaza su kaçması ise Hanefîlerde kaza gerektirir.
+Fıkıh|Hanefî mezhebine göre haccın iki rüknü hangileridir?|Arafat vakfesi ve ziyaret tavafı|Müzdelife vakfesi ve veda tavafı|İhram ve sa'y|Şeytan taşlama ve tıraş|İhram Hanefîlerde şarttır, sa'y ise vaciptir.
+Fıkıh|Arafat vakfesi hangi gün yapılır?|9 Zilhicce|8 Zilhicce|10 Zilhicce|12 Zilhicce|10 Zilhicce kurban bayramının ilk günüdür.
+Fıkıh|Umre ile haccı aynı yılın hac aylarında ayrı ihramlarla yapmaya ne denir?|Temettu' haccı|Kırân haccı|İfrâd haccı|Bedel haccı|Kırânda ikisi tek ihramla yapılır, ifrâdda umre yoktur.
+Fıkıh|Kocası ölen ve hamile olmayan kadının iddeti ne kadardır?|Dört ay on gün|Üç ay|Üç hayız süresi|Bir yıl|Bakara 234. Hamile kadının iddeti doğumla biter.
+Fıkıh|Nikâhta kadına verilmesi gereken mal veya paraya ne denir?|Mehir|Nafaka|Hibe|Diyet|Mehir kadının hakkıdır. Akitte söylenmese de nikâh geçerlidir.
+Fıkıh|Yemin kefaretinde ilk seçenekler arasında hangisi yoktur?|Üç gün oruç tutmak|On yoksulu doyurmak|On yoksulu giydirmek|Köle azat etmek|Oruç, bunlara gücü yetmeyen içindir (Mâide 89).
+Akaid|Cibrîl hadisinde sayılan iman esasları arasında hangisi yoktur?|Zekât vermek|Meleklere iman|Kitaplara iman|Kadere iman|Zekât İslam'ın şartlarındandır.
+Akaid|Hangisi selbî (tenzihî) sıfatlardandır?|Kıdem|İlim|Kudret|Kelâm|Kıdem, varlığının başlangıcı olmamasıdır. Diğerleri sübûtîdir.
+Akaid|Mâtürîdîlerin ayrı bir ezelî sıfat kabul ettiği, Eş'arîlerin etmediği sıfat hangisidir?|Tekvîn|İrade|Semi'|Hayat|Eş'arîler yaratmayı kudret sıfatının taallukuyla açıklar.
+Akaid|Ehl-i sünnete göre büyük günah işleyen mümin ne durumdadır?|Günahkâr mümindir|Kâfirdir|Ne mümin ne kâfirdir|Günahından sorumlu değildir|Hâricîler kâfir sayar, Mu'tezile iki konum arasında görür.
+Akaid|“el-Menzile beyne'l-menzileteyn” görüşü hangi mezhebindir?|Mu'tezile|Mürcie|Cebriyye|Hâriciyye|Mu'tezile'nin beş esasından biridir.
+Akaid|İnsanın fiillerinde hiçbir irade ve gücü olmadığını savunan mezhep hangisidir?|Cebriyye|Kaderiyye|Mürcie|Mu'tezile|Kaderiyye ise insanın fiilini kendi yarattığını savunur.
+Akaid|Ebû Hanîfe'ye ve Mâtürîdîlere göre imanın aslı nedir?|Kalbin tasdiki|Yalnızca dilin ikrarı|Tasdik, ikrar ve amelin toplamı|Allah'ı aklen tanımak|Dil ile ikrar, dünyada kişiye mümin muamelesi yapılması için aranır.
+Akaid|Peygamberlerin Allah'tan aldıklarını eksiksiz bildirme sıfatına ne denir?|Tebliğ|Sıdk|İsmet|Fetânet|Sıdk doğruluk, ismet günahtan korunma, fetânet üstün zekâdır.
+Akaid|Hangisi peygamberlerin ortak sıfatlarından değildir?|Gaybı kendiliğinden bilmek|Güvenilir olmak|Doğru sözlü olmak|Günahtan korunmuş olmak|Peygamber gaybı ancak Allah bildirirse bilir.
+Akaid|Allah'ın veli kullarında görülen olağanüstü hâle ne denir?|Kerâmet|Mucize|İrhâs|İstidrâc|Mucize peygamberlere aittir. İstidrâc, inkârcı veya günahkârda görülür.
+Akaid|Kabirde soru soran melekler hangileridir?|Münker ve Nekir|Kirâmen Kâtibîn|Hârût ve Mârût|Mâlik ve Rıdvân|Kirâmen Kâtibîn amelleri yazar.
+Akaid|Şîa'yı diğer mezheplerden ayıran temel inanç hangisidir?|İmametin nas ve tayinle olduğu|Kur'an'ın mahlûk olduğu|Büyük günahın küfür olduğu|İnsanın fiilinde mecbur olduğu|Şîa'ya göre imamet Hz. Ali ve soyunun hakkıdır.
+Akaid|Allah'ın âlemi yarattığını kabul edip vahyi ve peygamberliği reddeden görüş hangisidir?|Deizm|Ateizm|Agnostisizm|Politeizm|Agnostisizm, Tanrı'nın varlığının bilinemeyeceğini savunur.
+Siyer|Hz. Peygamber'in gençliğinde haksızlığa uğrayanları korumak için katıldığı birlik hangisidir?|Hilfü'l-fudûl|Ficâr|Dârünnedve|Mutayyebûn|Peygamberlikten sonra da çağrılsa yine katılacağını söylemiştir.
+Siyer|Gizli davet döneminde Müslümanların toplandığı ev kimindi?|Erkam b. Ebü'l-Erkam|Ebû Eyyûb el-Ensârî|Hz. Hamza|Mus'ab b. Umeyr|Dârülerkam, Safâ tepesinin yakınındaydı.
+Siyer|Müslümanlar baskıdan kurtulmak için ilk nereye hicret etti?|Habeşistan|Tâif|Yesrib|Yemen|Peygamberliğin 5. yılında, Necâşî'nin ülkesine gidildi.
+Siyer|Hüzün yılında vefat eden iki kişi kimdir?|Hz. Hatice ve Ebû Tâlib|Hz. Hatice ve Hz. Hamza|Ebû Tâlib ve Abdülmuttalib|Hz. Sümeyye ve Hz. Yâsir|Peygamberliğin 10. yılıdır. Tâif yolculuğu bundan sonradır.
+Siyer|Hicretten önce Medine'ye İslam'ı öğretmek için gönderilen sahabi kimdir?|Mus'ab b. Umeyr|Muâz b. Cebel|Ca'fer b. Ebû Tâlib|Bilâl-i Habeşî|Birinci Akabe Biatı'ndan sonra gönderildi. Muâz ise Yemen'e gönderilmiştir.
+Siyer|Hicret sırasında yapılan ilk mescit hangisidir?|Kubâ Mescidi|Mescid-i Nebevî|Mescid-i Kıbleteyn|Mescid-i Harâm|Medine'ye varmadan önce Kubâ'da yapıldı.
+Siyer|Muhacirlerle ensar arasında kurulan kardeşliğe ne denir?|Muâhât|Biat|Hilf|Velâ|Hicretten sonra Medine'de kurulmuştur.
+Siyer|Kıble hangi yıl Kâbe'ye çevrildi?|Hicretin 2. yılı|Hicretin 1. yılı|Hicretin 4. yılı|Peygamberliğin 12. yılı|Ramazan orucu da aynı yıl farz kılındı.
+Siyer|Uhud'da şehit düşen Hz. Peygamber'in amcası kimdir?|Hz. Hamza|Hz. Abbas|Ebû Tâlib|Zübeyr|Uhud hicretin 3. yılındadır. Okçuların yerini bırakması sonucu değiştirmiştir.
+Siyer|Hendek kazılmasını öneren sahabi kimdir?|Selmân-ı Fârisî|Sa'd b. Muâz|Huzeyfe b. Yemân|Hz. Ömer|İran'daki savunma yöntemini önermiştir.
+Siyer|Mûte Savaşı'nda üç komutanın ardından sancağı kim aldı?|Hâlid b. Velîd|Amr b. Âs|Ebû Ubeyde b. Cerrâh|Üsâme b. Zeyd|Zeyd b. Hârise, Ca'fer b. Ebû Tâlib ve Abdullah b. Revâha şehit olmuştu.
+Siyer|Hz. Peygamber'in katıldığı son sefer hangisidir?|Tebük|Huneyn|Hayber|Mûte|Hicretin 9. yılındadır.
+Siyer|Veda Haccı ne zamandır?|Hicretin 10. yılı|Hicretin 8. yılı|Hicretin 9. yılı|Hicretin 11. yılı|Hz. Peygamber ertesi yıl, 11/632'de vefat etti.
+Siyer|Hicrî takvim hangi halife döneminde kabul edildi?|Hz. Ömer|Hz. Ebû Bekir|Hz. Osman|Hz. Ali|Başlangıç olarak hicretin yapıldığı yıl alındı.
+Tefsir|İbn Kesîr'e göre tefsirde ilk başvurulacak kaynak hangisidir?|Kur'an'ın kendisi|Sahabe sözleri|Hz. Peygamber'in sünneti|Arap dili ve şiiri|Sıra: Kur'an, sünnet, sahabe sözü.
+Tefsir|“İmanlarına zulüm karıştırmayanlar” (En'âm 82) ayetindeki zulmü Hz. Peygamber nasıl açıklamıştır?|Şirk|Haksız kazanç|Yalan söylemek|Kul hakkı|Lokmân 13'teki “şirk büyük bir zulümdür” ayetiyle açıklamıştır.
+Tefsir|Mâide 3, Veda Haccı'nda Arafat'ta indiği hâlde neden Medenî sayılır?|Hicretten sonra indiği için|Medinelilere hitap ettiği için|Medine'de yazıya geçirildiği için|Mâide suresinin başı Medine'de indiği için|Yaygın kabul gören ölçüt yer değil zamandır.
+Tefsir|İçinde كَلَّا lafzı geçen sureler nasıl nitelenir?|Mekkî|Medenî|Hem Mekkî hem Medenî|Yarısı Mekkî, yarısı Medenî|Bu kelime Kur'an'ın yalnızca ikinci yarısındaki Mekkî surelerde geçer.
+Tefsir|Vahyin bir süre kesilmesine ne denir?|Fetretü'l-vahy|İnzâl|Arza-i ahîre|Tencîm|İlk ayetlerden sonra yaşandı; Müddessir'in ilk ayetleri bu aradan sonra indi.
+Tefsir|Hz. Peygamber'in vefat ettiği yıl Kur'an'ı Cebrâil ile iki kez karşılıklı okumasına ne denir?|Arza-i ahîre|Fetretü'l-vahy|Muâraza-i ûlâ|Cem'u'l-Kur'ân|Önceki yıllarda ramazanda bir kez okunurdu.
+Tefsir|Hz. Osman heyete, yazımda ayrılığa düşerlerse hangi lehçeyi esas almalarını söyledi?|Kureyş|Temîm|Hevâzin|Hüzeyl|Gerekçesi, Kur'an'ın onların diliyle inmesidir.
+Tefsir|Ayetlerin sure içindeki sırası hakkında âlimlerin görüşü nedir?|Tevkîfîdir, vahye dayanır|Hz. Osman'ın içtihadıdır|İniş sırasına göredir|Kâtiplerin tercihidir|Bu konuda icmâ nakledilir. Surelerin sırasında ise görüş ayrılığı vardır.
+Tefsir|Bakara 158'de Safâ ile Merve arasında sa'y için neden “günah yoktur” denmiştir?|Müslümanlar orada putlar bulunduğu için çekindiğinden|Sa'y isteğe bağlı bir ibadet olduğundan|Hacda sa'y yerine tavaf yeterli olduğundan|Mekke o sırada fethedilmediğinden|Nüzul sebebini bilmek yanlış anlamayı önler.
+Tefsir|“Nezelet fî kezâ” (şunun hakkında indi) sözü için hangisi doğrudur?|Nüzul sebebini de ayetin kapsamını da anlatabilir|Nüzul sebebini her zaman kesin gösterir|Ayetin neshedildiğini bildirir|Yalnızca Hz. Peygamber'in sözlerinde geçer|Kesin ifade, olayın ardından “bunun üzerine Allah indirdi” denmesidir.
+Tefsir|“Nâsih ve mensuh” ilmi neyi inceler?|Hükmü kalkan ve kaldıran nassları|Ayetler arasındaki anlam ilişkisini|Ayetlerin farklı okunuşlarını|Kur'an'daki yabancı kelimeleri|Ayetler arasındaki ilişkiyi münâsebâtü'l-Kur'ân inceler.
+Tefsir|Bazı surelerin başındaki الم gibi harflere ne denir?|Hurûf-ı mukattaa|Hurûf-ı med|Ahruf-i seb'a|Fâsıla|Yirmi dokuz surenin başında bulunur.
+Tefsir|Kur'an'daki yeminleri inceleyen ilme ne denir?|Aksâmü'l-Kur'ân|Emsâlü'l-Kur'ân|Vücûh ve nezâir|Garîbü'l-Kur'ân|Emsâl, Kur'an'daki temsilleri inceler.
+Tefsir|Aynı kelimenin Kur'an'da farklı anlamlarda kullanılması hangi ilmin konusudur?|Vücûh|Fezâil|Mübhemât|Resm-i mushaf|Nezâir, farklı kelimelerin yakın anlamda kullanılmasıdır.
+Tefsir|Kur'an'ın inkârcılara benzerini getirmeleri için meydan okumasına ne denir?|Tehaddî|Telfîk|Tertîl|Tenâsüb|İ'câzı gösteren yollardandır; Bakara 23 örnektir.
+Tefsir|Tasavvufî yorumlara ağırlık veren tefsire ne denir?|İşârî tefsir|Rivayet tefsiri|Fıkhî tefsir|İçtimaî tefsir|Kuşeyrî'nin Letâifü'l-işârât'ı örnektir. Zahirî anlamı inkâr etmemesi şarttır.
+Tefsir|İçtimaî tefsirin öncüsü sayılan Tefsîrü'l-Menâr kimlerin adıyla anılır?|Muhammed Abduh ve Reşîd Rızâ|Seyyid Kutub ve Mevdûdî|Tantâvî ve Merâgî|Âlûsî ve Şevkânî|Abduh'un derslerine dayanır, Reşîd Rızâ yazıya geçirip sürdürmüştür.
+Tefsir|Âlûsî'nin tefsiri hangisidir?|Rûhu'l-meânî|Fethu'l-kadîr|Rûhu'l-beyân|et-Tahrîr ve't-tenvîr|Fethu'l-kadîr Şevkânî'nin, Rûhu'l-beyân İsmâil Hakkı Bursevî'nin, et-Tahrîr İbn Âşûr'undur.
+Tefsir|“Ulûmü'l-Kur'ân” alanında el-İtkân kimin eseridir?|Süyûtî|Zerkeşî|İbn Teymiyye|Râgıb el-İsfahânî|Zerkeşî'nin eseri el-Burhân'dır.
+Tefsir|Kur'an kelimelerinin anlamını açıklayan el-Müfredât kimin eseridir?|Râgıb el-İsfahânî|Vâhidî|Süyûtî|Ebû Ubeyde|Kelimeleri köklerine göre alfabetik ele alır.
+Tefsir|Zina iftirasının cezasını ve İfk olayını anlatan sure hangisidir?|Nûr|Nisâ|Ahzâb|Mücâdele|İfk olayında Hz. Âişe'nin suçsuzluğu ayetle bildirildi.
+Tefsir|Başkasının evine izin almadan girmeyi yasaklayan ayet hangi suredendir?|Nûr|Hucurât|İsrâ|Mümtehine|Nûr 27. Hucurât'ta ise zan, gizli hâlleri araştırma ve gıybet yasaklanır.
+Tefsir|“Size bir fâsık haber getirirse araştırın” ayeti hangi suredendir?|Hucurât|Nûr|Nisâ|Tahrîm|Hucurât 6. Bir ihbarı değerlendirirken temel ölçüdür.
+Tefsir|“Kendiniz, ana babanız ve yakınlarınız aleyhine de olsa adaleti ayakta tutun” ayeti hangi suredendir?|Nisâ|Mâide|Nahl|En'âm|Nisâ 135. Mâide 8 ise bir topluluğa duyulan kinin adaletsizliğe itmemesini emreder.
+Tefsir|İşi ehline vermeyi ve adaletle hükmetmeyi birlikte emreden ayet hangisidir?|Nisâ 58|Bakara 177|Âl-i İmrân 104|Hucurât 13|Emanet ve ehliyet konusunun temel ayetidir.
+Tefsir|İyiliğe çağıran, kötülükten sakındıran bir topluluk bulunmasını isteyen ayet hangisidir?|Âl-i İmrân 104|Bakara 286|Mâide 3|Nahl 125|Nahl 125 ise davetin hikmet ve güzel öğütle yapılmasını ister.
+Hadis|Hadis usulünde bilinen ilk müstakil eser olan el-Muhaddisü'l-fâsıl kimindir?|Râmhürmüzî|Hâkim en-Nîsâbûrî|Hatîb el-Bağdâdî|İbnü's-Salâh|İbnü's-Salâh'ın eseri Mukaddime'dir.
+Hadis|Nuhbetü'l-fiker kimin hadis usulü eseridir?|İbn Hacer el-Askalânî|Nevevî|Süyûtî|İbn Kesîr|Kendi şerhi Nüzhetü'n-nazar'dır.
+Hadis|Sahâbe sözü olduğu hâlde içtihatla bilinemeyecek bir konuyu anlatan haber nasıl değerlendirilir?|Hükmen merfû|Maktû|Mürsel|Müdrec|Ravisi ehl-i kitaptan nakilde bulunmamış olmalıdır.
+Hadis|İttisal için hoca ile talebenin en az bir kez görüştüğünün bilinmesini şart koşan muhaddis kimdir?|Buhârî|Müslim|Hâkim|İbn Hibbân|Müslim aynı dönemde yaşamayı ve görüşme imkânını yeterli görür.
+Hadis|عَنْ lafzıyla rivayet edilen hadise ne denir?|Muan'an|Müselsel|Muallel|Musahhaf|Ravi müdellis değilse ve görüşme şartı varsa muttasıl kabul edilir.
+Hadis|Ravinin kendi sözünün hadise karışmasıyla oluşan hadise ne denir?|Müdrec|Maklûb|Muzdarib|Muallak|Karışma çoğunlukla metinde olur.
+Hadis|Sened veya metinde yer değiştirme bulunan hadise ne denir?|Maklûb|Müdrec|Müdelles|Mu'dal|Bağdatlı âlimlerin Buhârî'yi böyle karıştırılmış senedlerle sınadığı nakledilir.
+Hadis|Birbirine denk rivayetleri çelişen ve aralarında tercih yapılamayan hadise ne denir?|Muzdarib|Muhtelif|Mahfûz|Müşkil|Tercih mümkünse ızdırap kalkar.
+Hadis|Dış görünüşü sağlam olup gizli bir kusuru bulunan hadise ne denir?|Muallel|Metrûk|Mübhem|Munkatı|Bu kusuru ancak uzman muhaddisler fark eder.
+Hadis|Ravisi yalancılıkla itham edilen hadise ne denir?|Metrûk|Mevzû|Mürsel|Azîz|Hadis uydurduğu sabit olanın rivayetine mevzû denir.
+Hadis|Bir hadisin başka bir sahabiden gelen benzerine ne denir?|Şâhid|Mütâbi'|Müstahrec|Müsned|Aynı sahabiden başka yolla gelirse mütâbi' olur.
+Hadis|Hadis öğrenme yollarının en üstünü çoğunluğa göre hangisidir?|Semâ|İcâzet|Vicâde|Kitâbet|Semâ hocadan işitmek, arz veya kıraat hocaya okumaktır.
+Hadis|Hocanın hadisini kendi el yazısıyla yazılmış bulup nakletmeye ne denir?|Vicâde|Münâvele|İ'lâm|Vasiyet|Hocadan izin veya işitme yoktur.
+Hadis|Hadisleri sahabi ravilerine göre düzenleyen eser türüne ne denir?|Müsned|Sünen|Câmi'|Musannef|Ahmed b. Hanbel'in eseri en tanınmış örnektir.
+Hadis|Yalnızca ahkâm hadislerini fıkıh konularına göre toplayan eser türü hangisidir?|Sünen|Câmi'|Mu'cem|Müsned|Câmi'ler akaid, siyer, tefsir gibi konuları da içerir.
+Hadis|Hasen hadis terimini en çok kullanıp yaygınlaştıran müellif kimdir?|Tirmizî|Nesâî|İbn Mâce|Ebû Dâvûd|Hadislerin altında derecesini ve fakihlerin görüşünü de belirtir.
+Hadis|Riyâzü's-sâlihîn kimin eseridir?|Nevevî|Münzirî|İbn Hacer|Beyhakî|Ahlak ve ibadet hadislerini konularına göre toplar.
+Hadis|Sahîh-i Buhârî şerhi Fethu'l-bârî kimindir?|İbn Hacer el-Askalânî|Bedreddin el-Aynî|Nevevî|Kastallânî|Aynî'nin şerhi Umdetü'l-kārî'dir.
+Hadis|Hidâye'deki hadislerin tahrîci olan Nasbü'r-râye kimin eseridir?|Zeylaî|İbn Hacer|Irâkî|Süyûtî|İbn Hacer bunu ed-Dirâye adıyla özetlemiştir.
+Hadis|Hadis tahrîci ne demektir?|Hadisin asıl kaynaktaki yerini ve gerektiğinde derecesini göstermek|Hadisin metnini günümüz diline çevirmek|Hadisin senedini ezberden okumak|Hadisin söyleniş sebebini araştırmak|Söyleniş sebebini esbâbü vürûdi'l-hadîs inceler.
+Hadis|Birbirine aykırı görünen makbul hadisleri uzlaştıran ilim hangisidir?|Muhtelifü'l-hadîs|Garîbü'l-hadîs|İlelü'l-hadîs|Ricâl ilmi|İbn Kuteybe'nin Te'vîlü muhtelifi'l-hadîs'i tanınmış örnektir.
+Hadis|Halk arasında dolaşan sözlerin hadis olup olmadığını araştıran Keşfü'l-hafâ kimindir?|Aclûnî|Sehâvî|Münâvî|Ali el-Kārî|Sehâvî'nin bu alandaki eseri el-Makāsıdü'l-hasene'dir.
+Hadis|Hadis uyduran bir kişi neyi ihlal etmiş olur?|Adalet şartını|Zabt şartını|Yalnızca ittisal şartını|İcâzet şartını|Hz. Peygamber adına yalan söyleyenin rivayeti kabul edilmez.
+Hadis|“İşler niyetlere göredir” hadisini Hz. Peygamber'den nakleden sahabi kimdir?|Hz. Ömer|Ebû Hüreyre|Enes b. Mâlik|Hz. Ali|Buhârî'nin Sahîh'indeki ilk hadistir.
+Hadis|“Bir hâkim içtihat edip isabet ederse iki, yanılırsa bir ecir alır” hadisi neyi gösterir?|Ehil olanın gayretle verdiği yanlış karar günah sayılmaz|Her karar aynı derecede doğrudur|Hâkim kararından hiçbir zaman sorumlu olmaz|İçtihat yalnızca sahabeye aittir|Hüküm, içtihada ehil olanlar içindir.
+Fıkıh|Hanefî mezhebinde görüşlerine öncelik verilen zâhirü'r-rivâye kitapları kimindir?|İmam Muhammed|Ebû Yûsuf|İmam Züfer|Tahâvî|el-Asl, iki Câmi', iki Siyer ve ez-Ziyâdât'tan oluşur.
+Fıkıh|Hanefî kaynaklarında “Şeyhayn” kimlerdir?|Ebû Hanîfe ve Ebû Yûsuf|Ebû Yûsuf ve İmam Muhammed|Ebû Hanîfe ve İmam Muhammed|Ebû Hanîfe ve İmam Züfer|Ebû Yûsuf ile Muhammed'e Sâhibeyn, Ebû Hanîfe ile Muhammed'e Tarafeyn denir.
+Fıkıh|el-Hidâye kimin eseridir?|Merğînânî|Kudûrî|Serahsî|Kâsânî|Serahsî'nin eseri el-Mebsût, Kâsânî'ninki Bedâiu's-sanâi'dir.
+Fıkıh|Reddü'l-muhtâr kimin eseridir?|İbn Âbidîn|Haskefî|İbn Nüceym|İbnü'l-Hümâm|Haskefî'nin ed-Dürrü'l-muhtâr'ı üzerine hâşiyedir.
+Fıkıh|İstiftâ ne demektir?|Dinî bir meselenin hükmünü yetkili kişiye sormak|Sorulan soruya cevap olarak hüküm bildirmek|Mahkemede davayı karara bağlamak|İki mezhebin görüşünü birleştirmek|Soran müsteftî, cevaplayan müftîdir.
+Fıkıh|Fetva ile kazâ arasındaki temel fark nedir?|Fetva bilgi verir, kazâ tarafları bağlar|Fetva tarafları bağlar, kazâ bilgi verir|Fetva yalnızca ibadetlere, kazâ ahlaka ilişkindir|Fetva yazılı, kazâ sözlü olmak zorundadır|Kazâ, hâkimin uyuşmazlığı hükme bağlamasıdır.
+Fıkıh|Bir ibadette farklı mezheplerin hükümlerini, hiçbirine göre geçerli olmayacak biçimde birleştirmeye ne denir?|Telfik|Taklit|Tahrîc|Tercih|Bir mezhebin görüşünü almak taklittir.
+Fıkıh|Hanefîlere göre nikâh akdinin geçerliliği için hangisi gerekir?|İki şahidin bulunması|Mehrin peşin ödenmesi|İmamın dua etmesi|Akdin camide yapılması|Mehir söylenmese de akit geçerlidir, emsal mehir gerekir.
+Fıkıh|Kocanın yeni nikâh olmadan iddet içinde dönebildiği boşamaya ne denir?|Ric'î talak|Bâin talak|Muhâlea|Lian|Bâin talakta dönmek için yeni nikâh gerekir.
+Fıkıh|Kadının bir bedel karşılığında anlaşarak evliliği sona erdirmesine ne denir?|Muhâlea|Îlâ|Zıhâr|Tefvîz|Hul' de denir; Hanefîlere göre bâin talaktır.
+Fıkıh|Hangisi geçici evlenme engelidir?|Eşin kız kardeşi olmak|Sütkardeşi olmak|Üvey anne olmak|Kayınvalide olmak|Evlilik sona erince engel kalkar. Diğerleri süreklidir.
+Fıkıh|Hanefî mezhebinde müftâ bih görüşe göre süt akrabalığı doğuran emme süresi nedir?|İlk iki yıl|İlk altı ay|İlk üç yıl|İlk bir yıl|Ebû Hanîfe'nin görüşü otuz aydır, fetva İmâmeyn'in görüşüyledir.
+Fıkıh|Çocuğun bakım ve terbiyesini üstlenme hakkına ne denir?|Hidâne|Velâyet-i nedb|Kefâet|Nafaka|Küçük çocukta öncelik annededir.
+Fıkıh|Çocuğu olan ölen kişinin karısının miras payı nedir?|Sekizde bir|Dörtte bir|Yarım|Altıda bir|Nisâ 12. Çocuk yoksa dörtte birdir.
+Fıkıh|Çocuğu olmayan kadının kocası mirastan ne kadar alır?|Yarım|Dörtte bir|Sekizde bir|Üçte bir|Çocuk varsa dörtte birdir.
+Fıkıh|Tek kızı olan, oğlu bulunmayan ölenin kızı ne kadar pay alır?|Yarım|Üçte iki|Altıda bir|Dörtte bir|İki ve daha çok kız üçte ikiyi paylaşır.
+Fıkıh|Belirli payı olmayan, kalan mirası alan yakına ne denir?|Asabe|Ashâb-ı ferâiz|Zevi'l-erhâm|Mevlâ|Oğul en yakın asabedir.
+Fıkıh|Payların toplamının paydayı aşmasıyla paydanın büyütülmesine ne denir?|Avl|Red|Hacb|Münâsaha|Redde ise artan pay hak sahiplerine geri dağıtılır.
+Fıkıh|Bir mirasçının daha yakın mirasçı yüzünden mirastan kısmen veya tamamen yoksun kalmasına ne denir?|Hacb|Avl|Red|Tehârüc|Tehârüc, mirasçının anlaşarak mirastan çekilmesidir.
+Fıkıh|Mirasın üçte birinden fazlasını kapsayan vasiyet ne zaman geçerli olur?|Mirasçılar izin verirse|Vasiyet yazılı yapılırsa|İki şahit bulunursa|Vasiyet hayır kurumuna yapılırsa|Üçte bir sınırı Sa'd b. Ebî Vakkās hadisine dayanır.
+Fıkıh|Terikeden ilk olarak hangi harcama yapılır?|Cenaze masrafları|Vasiyetler|Mirasçıların payları|Bağışlar|Ardından borçlar, sonra üçte bir içinden vasiyet, en son miras gelir.
+Fıkıh|Peşin para ile ileride teslim edilecek malın satışına ne denir?|Selem|Murâbaha|Bey' bi'l-vefâ|İcâre|Malın niteliği, miktarı ve teslim zamanı belli olmalıdır.
+Fıkıh|Malın alış maliyetini bildirip üzerine belli kâr ekleyerek satmaya ne denir?|Murâbaha|Tevliye|Selem|Mudârebe|Tevliye maliyetine satıştır.
+Fıkıh|Bir tarafın sermaye, diğer tarafın emek koyduğu ortaklık hangisidir?|Mudârebe|İstisnâ'|Müzâraa|Havale|Kâr anlaşılan oranda paylaşılır, zarar sermayeden karşılanır.
+Fıkıh|Kira akdine fıkıhta ne denir?|İcâre|İâre|Vedîa|Hibe|İâre karşılıksız kullandırma, vedîa malı emanet bırakmadır.
+Fıkıh|Kamu görevlisine iş gördürmek için verilen menfaate fıkıhta ne denir?|Rüşvet|Hibe|Ücret|Karz|Alan da veren de hadiste kınanmıştır.
+Fıkıh|Bir malın gelirini hayır yoluna sürekli ayırıp aslını satışa kapatmaya ne denir?|Vakıf|Vasiyet|Sadaka-i fıtır|Karz-ı hasen|Vâkıfın şartlarına uyulur.
+Fıkıh|Şüphe bulununca had cezasını uygulamama ilkesi neye dayanır?|“Şüphe varsa hadleri düşürün” rivayetine|“Zarar giderilir” kaidesine|“Âdet hakem kılınır” kaidesine|Cezanın ertelenmesi kuralına|Şüpheden sanığın yararlanması ilkesine benzer.
+Usul|Yapılması da terk edilmesi de serbest olan fiile ne denir?|Mübah|Mendup|Tenzîhen mekruh|Müstehap|Yeme içme gibi fiiller aslında mübahtır.
+Usul|Genel bir hükmün kapsamını delille daraltmaya ne denir?|Tahsis|Takyid|Nesih|Tevil|Takyid, mutlak lafza kayıt eklenmesidir.
+Usul|Hangisi ehliyeti daraltan doğal (semâvî) arızalardandır?|Akıl hastalığı|Sarhoşluk|Bilgisizlik|İkrah|Diğerleri kişinin veya başkasının fiiliyle oluşur; müktesep arızadır.
+Usul|Nassta geçen niteliklerden illet olmaya elverişli olanı ayıklamaya ne denir?|Tenkîhu'l-menât|Tahkîku'l-menât|Tahrîcü'l-menât|Sedd-i zerâi'|Tahkîk, bilinen illetin yeni olayda bulunduğunu belirlemektir.
+Usul|Fıkıh usulünde fukahâ (Hanefî) metoduyla yazılan eser hangisidir?|Pezdevî'nin Kenzü'l-vüsûl'ü|Gazzâlî'nin el-Mustasfâ'sı|Cüveynî'nin el-Burhân'ı|Râzî'nin el-Mahsûl'ü|Diğerleri mütekellimîn metoduyla yazılmıştır.
+Mezhepler|Hz. Ali'den Hakem olayı sonrasında ayrılan ilk fırka hangisidir?|Hâricîler|Mürcie|Mu'tezile|Zeydiyye|Harûrâ'da toplandıkları için Harûriyye de denir.
+Mezhepler|İran'da nüfusun çoğunluğunun bağlı olduğu Şiî kolu hangisidir?|İsnâaşeriyye|Zeydiyye|İsmâiliyye|Nusayriyye|On iki imam inancından dolayı bu adı alır; fıkhına Ca'ferîlik denir.
+Mezhepler|Hz. Ebû Bekir ve Hz. Ömer'in halifeliğini meşru gören Şiî kol hangisidir?|Zeydiyye|İsmâiliyye|İsnâaşeriyye|Dürzîlik|Daha faziletlisi varken başkasının imam olabileceğini kabul eder. Yemen'de yaygındır.
+Mezhepler|Eş'arî'nin ayrıldığı hocası Ebû Ali el-Cübbâî hangi mezheptendi?|Mu'tezile|Mürcie|Kerrâmiyye|Hâriciyye|Üç kardeş tartışması ayrılığın sebebi olarak nakledilir.
+Mezhepler|Büyük günah işleyenin hükmünü ahirete bırakan fırka hangisidir?|Mürcie|Mu'tezile|Hâriciyye|Cebriyye|İrcâ, erteleme demektir.
+Dinler tarihi|Yahudi sözlü geleneğinin yazıya geçirilmiş temel metni hangisidir?|Mişna|Tanah|Zebur|Septuaginta|Mişna ile yorumu Gemara, Talmud'u oluşturur. Tanah yazılı kutsal kitaptır.
+Dinler tarihi|Hristiyanlıkta Baba ile Oğul'un aynı özden olduğunu kabul eden ilk genel konsil hangisidir?|İznik (325)|Efes (431)|Kadıköy (451)|Trent (1545)|Arius'un görüşü reddedildi.
+Dinler tarihi|Hangi İncil sinoptik İnciller arasında yer almaz?|Yuhanna|Matta|Markos|Luka|Diğer üçü anlatım bakımından birbirine yakındır.
+Dinler tarihi|Protestan reformunu 1517'de 95 tezle başlatan kimdir?|Martin Luther|Jean Calvin|Ulrich Zwingli|Thomas More|Tezler endüljans satışına karşıydı.
+Dinler tarihi|Budizm'in kurucusunun asıl adı nedir?|Siddhartha Gautama|Vardhamana Mahavira|Guru Nanak|Lao Tse|Mahavira Caynizm'in, Guru Nanak Sihizm'in kurucusudur.
+Dinler tarihi|Hinduizm'in en eski kutsal metinleri hangileridir?|Vedalar|Tripitaka|Avesta|Adi Granth|Tripitaka Budizm'in, Avesta Zerdüştlüğün, Adi Granth Sihizm'indir.
+Tasavvuf|Cibrîl hadisinde tasavvufun konusuyla ilişkilendirilen kavram hangisidir?|İhsan|İslam|Kader|Kıyamet alametleri|Allah'ı görüyormuş gibi kulluk etmektir.
+Tasavvuf|Tasavvufta makam ile hâl arasındaki fark nedir?|Makam çabayla kazanılır, hâl Allah vergisidir|Makam geçicidir, hâl kalıcıdır|Makam sevgiyle, hâl korkuyla ilgilidir|Makam müride, hâl mürşide aittir|Makam kalıcı, hâl gelip geçici kabul edilir.
+Tasavvuf|er-Risâle adlı tasavvuf klasiği kimin eseridir?|Kuşeyrî|Gazzâlî|Hücvîrî|Kelâbâzî|Hücvîrî'nin eseri Keşfü'l-mahcûb, Kelâbâzî'ninki et-Taarruf'tur.
+Tasavvuf|“Sahv” yolunun öncüsü sayılan sûfî kimdir?|Cüneyd-i Bağdâdî|Bâyezîd-i Bistâmî|Hallâc-ı Mansûr|Râbia el-Adeviyye|Sahv ayıklık ve temkindir. Bistâmî sekr yoluyla anılır.
+Türk-İslam tarihi|Türklerin İslamlaşmasını hızlandıran Talas Savaşı hangi yıldadır?|751|651|840|1040|Abbâsîler ile Çin arasında yapıldı, Karluklar Müslümanların yanında yer aldı.
+Türk-İslam tarihi|Bağdat'ta Nizâmiye Medresesi hangi devlet döneminde kuruldu?|Büyük Selçuklular|Karahanlılar|Gazneliler|Osmanlılar|Adını vezir Nizâmülmülk'ten alır.
+Türk-İslam tarihi|Osmanlı'da ilk medrese nerede ve kimin döneminde açıldı?|İznik'te Orhan Gazi|Bursa'da Osman Gazi|Edirne'de I. Murad|İstanbul'da Fatih|İlk müderrisi Dâvûd-i Kayserî'dir.
+Türk-İslam tarihi|Osmanlı'da halkın dinî sorularını cevaplayan teşkilatın başındaki kişi kimdi?|Şeyhülislam|Kazasker|Defterdar|Nişancı|İlk örneği Molla Fenârî kabul edilir. Kazasker yargı ve eğitim işlerine bakardı.
+Türk-İslam tarihi|Diyanet İşleri Reisliği'nin ilk başkanı kimdir?|Mehmet Rifat Börekçi|Ahmet Hamdi Akseki|Mehmet Şerefettin Yaltkaya|Elmalılı Hamdi Yazır|3 Mart 1924'te kurulan teşkilata aynı yıl atandı.
+Akaid|İnsan fiillerinde Ehl-i sünnetin “kesb” kavramı neyi anlatır?|İnsan seçer ve yönelir, Allah yaratır|İnsan kendi fiilini yaratır|İnsanın hiçbir seçimi yoktur|Fiil sebepsiz kendiliğinden oluşur|İlki sorumluluğu temellendirir; ikincisi Mu'tezile'nin, üçüncüsü Cebriyye'nin görüşüdür.
+Akaid|“İki elçi arasında peygamberin mesajının ulaşmadığı dönem” anlamına gelen kavram hangisidir?|Fetret|Berzah|Kıyamet|Hicret|En çok Hz. Îsâ ile Hz. Muhammed arasındaki dönem için kullanılır.`
 };
 
 // On haftalık program. Her haftada Pazartesi-Cumartesi için altı başlık.
@@ -728,7 +1063,7 @@ const HAFTALAR = [
  { k:"ANY", ad:"Seviye testi, Anayasa m.1-74", hedef:"Temel hakların sınırlanma ölçütlerini ezbere yazmak", g:["Seviye testi, ardından Anayasa m.1-11","Anayasa m.12-23","Anayasa m.24-34","Anayasa m.35-49","Anayasa m.50-65","Anayasa m.66-74 ve haftanın tekrarı"] },
  { k:"D633", ad:"Anayasa m.75-177, 633 sayılı Kanun", hedef:"633'teki kurul, üye ve süre sayılarını hatasız bilmek", g:["Anayasa m.75-100","Anayasa m.101-122","Anayasa m.123-137","Anayasa m.138-177","633 m.1-7","633 m.7/A ve sonrası"], kd:["ANY","ANY","ANY","ANY","D633","D633"] },
  { k:"D657", ad:"657 m.1-123: ödevler, yasaklar, atama, izin", hedef:"Ödev ve yasakları örnek olayda tanımak", g:["657 m.1-16","657 m.17-42","657 m.43-63","657 m.64-93","657 m.94-111: çekilme ve izinler","657 m.112-123 ve haftanın tekrarı"] },
- { k:"D4483", ad:"657 m.124-145: disiplin. 4483'ün tamamı", hedef:"Bir ihbarın izin ve disiplin yolunu şemayla anlatmak", g:["657 m.124-126","657 m.127-136","657 m.137-145","4483 m.1-6","4483 m.7 ve sonrası","Bir ihbarın izlediği yolu şemayla çizin"], kd:["D657","D657","D657","D4483","D4483","D4483"] },
+ { k:"D4483", ad:"657 m.124-145: disiplin. 4483'ün tamamı", hedef:"Bir ihbarın izin ve disiplin yolunu şemayla anlatmak. 24 Ocak: ikinci seviye testi", g:["657 m.124-126","657 m.127-136","657 m.137-145","4483 m.1-6","4483 m.7 ve sonrası","Bir ihbarın izlediği yolu şemayla çizin"], kd:["D657","D657","D657","D4483","D4483","D4483"] },
  { k:"TCK", ad:"TCK m.1-75 ve m.247-266", hedef:"Zimmet, irtikâp, rüşvet ve m.257'yi ayırmak", g:["TCK m.1-23","TCK m.24-36","TCK m.37-60","TCK m.61-75","TCK m.247-256","TCK m.257-266"] },
  { k:"CMK", ad:"TCK m.267-298 ve CMK", hedef:"Soruşturmadan iddianameye süreci yazmak", g:["TCK m.267-298","CMK m.2 tanımlar, m.43-61 tanıklık","CMK m.62-73 bilirkişi, m.90-108 yakalama ve tutuklama","CMK m.116-135 arama, elkoyma, iletişim","CMK m.145-169 ifade, müdafi, soruşturma","CMK m.170-175 iddianame, m.223, m.231 HAGB"], kd:["TCK","CMK","CMK","CMK","CMK","CMK"] },
  { k:"RTY", ad:"Rehberlik ve Teftiş ile Görev ve Çalışma yönetmelikleri", hedef:"Müfettişin görev ve yetkilerini saymak", g:["Rehberlik ve Teftiş Yönetmeliği, ilk üçte bir","Rehberlik ve Teftiş Yönetmeliği, ikinci üçte bir","Rehberlik ve Teftiş Yönetmeliği, son üçte bir","Görev ve Çalışma Yönetmeliği, ilk üçte bir","Görev ve Çalışma Yönetmeliği, ikinci üçte bir","Görev ve Çalışma Yönetmeliği, son üçte bir"], kd:["RTY","RTY","RTY","GCY","GCY","GCY"], y:1 },
@@ -736,7 +1071,8 @@ const HAFTALAR = [
  { k:"ANY", ad:"Bütün kanunların ikinci turu, yanlış defteri", hedef:"İlk deneme: tam yazılı, süreli", g:["Anayasa ikinci tur","633 ikinci tur","657 ikinci tur","4483 ikinci tur","TCK ikinci tur","CMK ikinci tur"], kd:["ANY","D633","D657","D4483","TCK","CMK"] },
  { k:"ANY", ad:"Yalnızca zayıf çıkan konular", hedef:"İkinci deneme, hafta ortasında", g:["En zayıf ders","İkinci zayıf ders","İkinci deneme, tam yazılı ve süreli","Denemenin yanlışları","Süre ve sayı kartları","Hafif tekrar"] }
 ];
-const SOZLU = ["Tefsir","Hadis","Fıkıh","Akaid","Siyer","Türk-İslam tarihi"];
+// Pazartesi-Cumartesi. Birden çok ders yazan günlerde dersler haftadan haftaya sırayla gelir.
+const SOZLU = [["Tefsir"],["Hadis"],["Fıkıh"],["Tefsir usulü","Hadis usulü","Fıkıh usulü"],["Akaid"],["Siyer","Türk-İslam tarihi"]];
 const KONULAR = [
  "“Denetim, hata aramak kadar rehberlik etmektir.”","Cami, mahallenin yalnızca ibadet yeri midir?","Kamu görevlisinde adalet duygusu","Doğru bilgi çağında din hizmeti","Emanet ve ehliyet",
  "Gençlere ulaşmanın yolları","Hukuk devleti ve vicdan","Dijital dünyada dinî rehberlik","“İnsanı yaşat ki devlet yaşasın.”","Bir kurumu ayakta tutan güven"
