@@ -1,1 +1,60 @@
-(window.ANLATIM ||= {}).RTY = ``;
+(window.ANLATIM ||= {}).RTY = `
+#1-19|Müfettiş kimdir, ne yapar?|Bu yönetmelik gireceğiniz mesleğin kendi kuralıdır. İlk bölüm teşkilatı ve yetkiyi anlatır: Rehberlik ve Teftiş Başkanlığı doğrudan Diyanet İşleri Başkanına bağlıdır, müfettiş onun adına çalışır.¶Üç kümeyi ayrı ayrı öğrenin: müfettişin görevleri (12), uyması gereken davranış kuralları (14), görevden uzaklaştırma yetkisi (15 ve 16). Son küme 657 sayılı Kanunun 137-145. maddeleriyle birlikte sorulmaya çok uygundur.
+1|Yönetmelik, Rehberlik ve Teftiş Başkanlığının görev, yetki, sorumluluk ve çalışma usulünü düzenler.
+2|Teftiş Başkanını, müfettişleri, müfettiş yardımcılarını ve büro personelini ilgilendiren kuralları kapsar.
+3|Dayanağı Diyanet teşkilat kanunu olan 633 sayılı Kanunun 11. maddesidir.
+4|Tanımlar maddesidir. Bu yönetmelikte "müfettiş" denince Teftiş Başkanı, başmüfettişler ve müfettişler anlaşılır. Müfettiş yardımcısı ayrı tanımlanır, müstakil yetkili olan da olmayan da bu sözün içindedir.|"Başkan" tek başına geçerse Diyanet İşleri Başkanıdır, Rehberlik ve Teftiş Başkanı değildir.
+5|Teftiş Başkanlığı doğrudan Diyanet İşleri Başkanına bağlıdır, görevini onun adına yapar. Müfettişe Başkan ve Rehberlik ve Teftiş Başkanı dışında kimse emir veremez.|Başkan yardımcısı, genel müdür, vali veya müftü müfettişe talimat veremez.
+7|Teftiş Başkanlığı merkez, taşra ve yurt dışı teşkilatını denetler, inceleme ve soruşturma yaptırır, raporları değerlendirir, denetim ilkelerini belirler, Başkana öneri sunar ve personele rehberlik eder.|Anlayış önce eğitici, öğretici ve usulsüzlüğü önleyicidir. Ceza aramak amaç olarak sayılmaz.
+9|Teftiş Başkanı birimi yönetir, müfettişlere görev verir, gerekirse kendisi de teftiş ve soruşturma yapar. Yıllık programı hazırlar, raporları inceleyip ilgili yere gönderir, sınavların yapılmasını sağlar.|Yıllık programı Teftiş Başkanı hazırlar, Diyanet İşleri Başkanı onaylar.
+10|Teftiş Başkanı kendisine yardım etmeleri için yeterli sayıda müfettişi refakat müfettişi olarak görevlendirebilir.
+11|Büro yazışma, kayıt, arşiv ve rapor işlerini yürütür. Büro çalışanları öğrendiklerini gizli tutar.
+12|Müfettişin görev ve yetki listesidir. Teftiş eder, inceler, soruşturur, rehberlik yapar ve sonucunu raporlar. Belge ister, yolsuzluk kanıtı olan belgenin aslını alabilir, kasa ve depoyu sayabilir, mühürleyebilir.|Görev emrinin dışında bir yolsuzluk görürse hemen bildirir. Gecikmede zarar varsa beklemeden delilleri toplar. 4483 kapsamındaki bir suçu görürse yetkili birime bildirir, ön incelemeyi kendiliğinden başlatmaz.
+13|Müfettiş ve yardımcısı kendi kararıyla teftişe çıkamaz. Başkanın onayı ve Teftiş Başkanının talimatı gerekir.
+14|Müfettişin uyması gereken davranış kurallarıdır. İcraya karışamaz, incelediği belgede düzeltme yapamaz, teftiş ettiği kişilerle menfaat ilişkisi kuramaz, öğrendiği sırrı açıklayamaz.|Üçüncü dereceye kadar kan, ikinci dereceye kadar kayın hısımlarının işine bakamaz, durumu yazıyla bildirir. İncelediği belgeye tarih atıp imzalayabilir, bu düzeltme sayılmaz.
+15|Müfettiş ve müstakil yetkili müfettiş yardımcısı, dört hâlde memuru geçici olarak görevden uzaklaştırabilir: görevde kalması sakıncalıysa, belge, para veya malı göstermekten kaçınıyorsa, 3628 sayılı Kanunun 17. maddesindeki fiilleri işlemişse, belgede sahtecilik veya tahrifat yapmışsa.|Müstakil yetki almamış yardımcı bu yetkiyi kullanamaz. Belge göstermekten kaçınma tutanakla tespit edilir. Tedbir soruşturmanın her safhasında alınabilir.
+16|Uzaklaştırma gerekçesiyle birlikte üç yere hemen yazıyla bildirilir: memurun kendisine, birim amirine, Teftiş Başkanlığına. Bu soruşturma öteki işlerden önce bitirilir.|Görevin aksamaması için tedbiri müfettiş değil birim amiri alır. Tedbirin kalkması gerekiyorsa müfettiş derhal Teftiş Başkanlığına bildirir.
+17|İşler grupla yürütülebilir. Grubun en kıdemlisi başkandır, iş bölümünü yapar, haberleşmeyi sağlar ve raporları teslim eder.
+18|Müfettiş başladığı işi ara vermeden kendisi bitirir. Asıl olan işin devredilmemesidir. Devir zorunluysa Başkanın onayı ve Teftiş Başkanının yazılı emri gerekir.|Devir tutanağı en az iki nüsha olur. Belgeler iki nüsha dizi pusulasına bağlanır: biri devralana, ikincisi Teftiş Başkanlığına verilir.
+19|Mesleğe müfettiş yardımcısı olarak girilir, bunun için giriş sınavını kazanmak şarttır. Sınavın yapılmasını Teftiş Başkanı teklif eder, Başkan onaylar.
+#20-38|Giriş sınavı, yardımcılık ve yeterlik|Bu bölüm sizin yol haritanızdır. Önce giriş sınavı (20-25), sonra üç yıllık yardımcılık (26, 27), sonunda yeterlik sınavı (28-31) gelir.¶Rakamları sırayla ezberleyin: kopya, itiraz ve başarı puanı kuralları iki sınavda benzer, kurul üyeleri ise farklıdır.
+20|Giriş sınavına başvuru şartlarını sayar: dinî yükseköğrenim (kadroların sınırlı bir bölümü için hukuk, siyasal, iktisat gibi alanlar), yaş, en az vaizlik dengi kadroda bulunma, KPSS taban puanı, sağlık, askerlik, adlî sicil ve ortak nitelik.|Yaş için sınavın yapıldığı yılın ocak ayının ilk günü esas alınır, bu tarihte 35 yaşını doldurmamış olmak gerekir. İki kez başarısız olan bir daha giremez.
+22|Sınav, başvuru süresinin bitiminden en az 30 gün önce teşkilata, Başkanlığın internet sayfasında, Resmî Gazetede ve yüksek tirajlı bir gazetede duyurulur. Duyuruda şartlar, KPSS taban puanı, konular, yer ve zaman bulunur.
+23|Giriş sınavı kurulu Teftiş Başkanının başkanlığında iki müfettiş, bir Din İşleri Yüksek Kurulu üyesi ve bir hukuk müşavirinden oluşur. Dört yedek üye belirlenir.|Yeterlik sınavı kurulu farklıdır: orada Teftiş Başkanının yanında dört müfettiş vardır (28).
+24|Sınav yazılı ve sözlüdür, yazılıyı kazanamayan sözlüye giremez. Yazılıda Anayasa, 633 ve Başkanlık mevzuatı, 657, 4483, TCK, CMK, Türkçe kompozisyon ve Arapça vardır. Sözlüde Kur'an tilaveti ve anlamı, tefsir, hadis, akaid, fıkıh, siyer, Türk-İslam tarihi, genel kültür ve yazılı konuları sorulur.|Kopya girişiminde bulunan tutanakla çıkarılır ve bir daha giriş sınavına alınmaz. Geç gelen de sınava alınmaz.
+25|Başarı puanı 100 üzerinden 70'tir. Sonuca 10 gün içinde itiraz edilir, itiraz 10 gün içinde incelenir. Puanlar eşitse önce yazılı, sonra KPSS puanına bakılır.|Kadro sayısından fazla aday başarılı olursa, sıralamaya giremeyenler için kazanılmış hak doğmaz.
+26|Müfettiş yardımcılığı üç yıl sürer ve üç dönemdir: 3 ay eğitim, 20 ay iki ayrı müfettişin yanında çalışma, 13 ay müstakil yetkiyle çalışma.|3 + 20 + 13 = 36 ay. Müstakil yetki kendiliğinden gelmez: Teftiş Başkanlığı teklif eder, Başkan onaylar.
+27|Yardımcı mesleğe uygun olmadığını gösterirse yeterlik sınavı beklenmez, durumuna uygun başka göreve atanır.|Bağdaşmayan tutum ve davranışın hukuki delille tespit edilmesi gerekir. Bu kural üç dönemin hepsinde geçerlidir.
+28|Yeterlik sınavı kurulu Teftiş Başkanı ile dört müfettişten oluşur. Üyeleri Teftiş Başkanı önerir, Başkan onaylar. Dört de yedek üye vardır.
+29|Yeterlik sınavının zamanı en az bir ay önce bildirilir. Giriş konularına 2577, 2860, 3628, 5018, 5442 ve 6245 sayılı kanunlar eklenir. Yardımcının müstakil yazdığı raporlar da puanlanır.
+30|Yazılı, sözlü ve raporların her birinden 70 almak gerekir. Üçünün ortalaması başarı notudur. Başaramayana bir yıl içinde bir hak daha verilir, yine olmazsa başka kadroya atanır.|Geçerli mazereti olmadan sınava girmeyen de başka kadroya atanır. İtiraz ve inceleme süreleri onar gündür.
+31|Yeterlik sınavını kazanıp müfettiş olanların sonraki terfileri genel hükümlere göre yapılır.
+32|Başmüfettişlik için en az beş yıl müfettişlik gerekir. Kıdem ve başarıya bakılır. Teftiş Başkanı teklif eder, Başkan onaylar.|Beş yıl dolunca atama kendiliğinden olmaz, boş kadro şarttır.
+33|Kıdem müfettiş yardımcılığına girişle başlar. Süreler eşitse yardımcılarda giriş sınavı, müfettişlerde yeterlik sınavı derecesine, başmüfettişlerde önce atanma tarihine bakılır.
+34|Müfettiş kendi isteği dışında kolayca görevden alınamaz. Bunun için sağlık, ahlak veya meslek yetersizliğinin belgelenmesi gerekir.|Belge üç yoldan gelir: yargı kararı, sağlık kurulu raporu, soruşturma sonucu.
+35|Başka göreve geçen müfettiş, niteliğini kaybetmemişse ve boş kadro varsa mesleğe dönebilir.|Müfettişlik yeterliğini kaybettiği için ayrılan bir daha atanmaz.
+36|Müfettiş ve yardımcısı inceleme ve meslekî gelişim için yurt dışına gönderilebilir. Dönünce raporunu en geç bir ay içinde sunar.
+37|İzin ve raporlarda genel kurallar uygulanır. Görevdeyken zorunlu izin kullanan, ayrılış ve dönüş tarihini en hızlı yolla bildirir.
+38|Yolluk ve yevmiye merkezde Başkanlık saymanlığından, taşrada defterdarlık veya malmüdürlüğünden alınır. Müfettiş aylık bildirimini izleyen ayın ilk haftasında Teftiş Başkanlığına gönderir.|Çekilen para hak edilen miktarı aşmamalıdır.
+#39-57|Teftiş türleri ve raporlar|En çok soru çıkarabilecek yer 43 ve 45-51. maddelerdir. Teftiş ikiye ayrılır: genel teftiş programa bağlıdır, özel teftiş Başkanın ihtiyaç duyduğu konuda program dışı yapılır.¶Altı rapor türünü tek kelimeyle eşleştirin: cevaplı rapor düzeltilecek hata, inceleme raporu araştırma, genel teftiş raporu hizmetin tümü, performans raporu personel, soruşturma raporu suç, ön inceleme raporu 4483.
+39|Müfettiş görevi için kurumlar ve kişilerle doğrudan yazışır. Cumhurbaşkanlığı, TBMM, yüksek mahkemeler, bakanlıklar ve kurumların merkez ile yurt dışı teşkilatlarına ise Teftiş Başkanlığı aracılığıyla yazar.|İl müdürlüğüne doğrudan yazabilir, bakanlığa yazamaz.
+40|Müfettiş, Teftiş Başkanlığına ve başka makamlara verdiği rapor ve yazıları zimmet defterine kaydeder ve kendi özel sayısını verir.
+41|Müfettişlere ve müstakil yetkili yardımcılara beratıyla birlikte resmî mühür verilir. Başkanın imzaladığı kimlik belgesi ise yetkili yetkisiz bütün müfettiş ve yardımcılara verilir.|Mühür için müstakil yetki şarttır, kimlik için değildir.
+42|Müfettiş ve yardımcılarının bilgisini artırmak için hizmet içi eğitim yapılır.
+43|Genel teftiş merkez, taşra, yurt dışı ve KKTC din hizmetlerini kapsar, üç yılda bir yapılır. Hac her yıl, umre her dönem teftiş edilir. Özel teftiş Başkanın ihtiyaç duyduğu konuda program dışı yapılır.|Programı her yıl Teftiş Başkanı hazırlar, Başkan onaylar.
+44|Müfettiş teftişin tarihlerini, incelediği dönemi ve tespitlerini teftiş defterine yazar, mühürleyip imzalar ve birim yetkilisine verir. Sonraki teftişte eski tespitlerin düzeltilip düzeltilmediğine bakılır.|Defterin tutulması, korunması ve devrinden birim amiri sorumludur, müfettiş değil.
+45|Altı rapor türü vardır: cevaplı, inceleme, genel teftiş, performans değerlendirme, soruşturma, ön inceleme. Rapor gerekmiyorsa durum bir yazıyla bildirilir.|"Özel teftiş raporu" bu maddede ayrı bir tür olarak sayılmaz.
+46|Cevaplı rapor, genel teftişte hatalı veya eksik bulunan ve birimin düzeltmesi gereken önemli işlemler için yazılır.
+47|İnceleme raporu, suç soruşturması gerektirmeyen konularda ve Başkanın ihtiyaç duyduğu araştırmalarda yazılır.
+48|Genel teftiş raporu, hizmetin mevzuata uygunluğunu ve personelin verimini yerinde inceleyip ulaşılan sonuç ve teklifleri gösterir.
+49|Performans değerlendirme raporu, birim amiri ve gerekirse memurlar hakkında müfettişin görüş ve kanaatini belirtir.
+50|Soruşturma raporu, kanunların suç saydığı eylemler hakkında yazılır.|Tanımda "suç" geçer. Ön inceleme raporuyla karıştırmayın, o yalnız 4483 usulüne göre yazılır.
+51|Ön inceleme raporu, 4483 sayılı Kanuna göre yapılan ön incelemenin sonunda yazılır.
+52|Raporların nasıl düzenleneceği ve hangi işlemlerden geçeceği yönergeyle belirlenir.
+53|Teftiş edilenler gizli de olsa istenen belgeyi ve parayı ilk istekte göstermek, soruları geciktirmeden cevaplamak ve müfettişe uygun çalışma yeri sağlamak zorundadır.|Belgenin aslı alınırsa yerine onaylı suret bırakılır. Teftiş sırasında personelin izni müfettişin isteğiyle durdurulabilir.
+54|Uygulamaya ilişkin diğer konular yönergeyle belirlenir.
+55|Eski yönetmelik, yani 1993 tarihli Teftiş Kurulu Yönetmeliği yürürlükten kalkmıştır.
+Geçici 1|Yönetmelik çıkmadan önce atanmış olanları, sonradan getirilen bazı başvuru şartlarının dışında tutar.
+56|Yönetmelik yayımlandığı gün yürürlüğe girer.
+57|Yönetmeliği Diyanet İşleri Başkanı yürütür.
+`;
