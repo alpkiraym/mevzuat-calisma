@@ -24,8 +24,8 @@ h2:first-child{margin-top:4px}
 p{margin:8px 0;max-width:66ch}
 a{color:var(--link)}
 .not{font-size:16px;opacity:.85}
-nav{position:fixed;inset:auto 0 0;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--bg);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0)}
-nav a{display:grid;place-items:center;min-height:58px;font-weight:700;font-size:16px;color:var(--ink);text-decoration:none;border-top:5px solid transparent;margin-top:-2px}
+nav{position:fixed;inset:auto 0 0;z-index:5;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:var(--bg);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0)}
+nav a{display:grid;place-items:center;min-height:58px;font-weight:700;font-size:clamp(14px,4vw,17px);color:var(--ink);text-decoration:none;border-top:5px solid transparent;margin-top:-2px}
 nav a[aria-current]{border-color:var(--red);color:var(--link)}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 main:focus{outline:0}
@@ -66,3 +66,21 @@ textarea#yazi{min-height:44vh}input[type=date]{width:auto;min-height:48px}
 table{border-collapse:collapse;width:100%}td{padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{font-weight:700;white-space:nowrap}tr.simdi td{background:var(--soft)}
 #durum{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:8px;font-weight:700;z-index:6;max-width:90vw}
 @media(min-width:800px){body{padding-bottom:30px}nav{position:sticky;inset:0 0 auto;border:0;border-bottom:2px solid var(--line);padding-inline:max(18px,calc((100vw - 784px)/2))}nav a{border-top:0;border-bottom:5px solid transparent;margin:0 0 -2px}.in{padding:28px 18px}}
+
+.liste{display:grid;gap:8px;margin:12px 0}.liste a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;min-height:56px;padding:10px 16px;border:2px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none}
+.liste b{font-size:20px;line-height:1.25}.liste span{color:var(--link);font-weight:700}
+.liste.dar a{grid-template-columns:7em minmax(0,1fr);min-height:48px;padding:8px 14px}.liste.dar b{font-size:18px}.liste.dar span{font-weight:400;color:inherit}
+input[type=search]{width:100%;min-height:52px;font:20px AS,"Segoe UI",sans-serif;padding:8px 14px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.ayar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}.ayar .sec{margin:0}.ayar .sec span{padding:4px 11px}.harf{display:flex;gap:8px}.harf button{min-height:44px;padding:4px 16px}
+.oku{font-size:var(--boy,20px);line-height:1.6}.oku p{margin:.65em 0;max-width:62ch;overflow-wrap:break-word}
+.giris{font-size:1.05em;margin:20px 0 6px}
+.madde{margin:0 0 44px;padding-top:26px;border-top:2px solid var(--line);margin-top:26px;scroll-margin-top:70px}.madde h3{font-size:1.35em;line-height:1.2;margin:0 0 12px;font-weight:800}.madde h3 span{display:block;font-size:.8em;font-weight:700;margin-top:3px;color:var(--link)}
+.madde h4{font-size:1em;margin:1.1em 0 .4em}.kisim{font-size:16px;font-weight:700;opacity:.85}
+.oku .etiket{font-size:16px;font-weight:700;margin:0 0 6px}
+.sade{background:var(--soft);border-radius:10px;padding:14px 16px;margin:0 0 20px}.sade>:last-child{margin-bottom:0}.sade .etiket{color:var(--link)}.dikkat strong{color:var(--red)}
+.resmi small{font-size:16px;opacity:.75}.resmi .bent{padding-inline-start:1.1em;text-indent:-1.1em}.dip{font-size:16px;opacity:.85}.kalkti{opacity:.75;border-top:1px solid var(--line);padding-top:12px}
+.gecis{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.gecis a{min-height:48px;display:flex;align-items:center;font-weight:700}.gecis a:last-child{justify-content:flex-end;text-align:end}
+.sure{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:18px}.sure strong{font-variant-numeric:tabular-nums;font-size:22px}
+.o.sec1{border-color:var(--btn);box-shadow:inset 7px 0 var(--btn);font-weight:700}
+.izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px}.izgara button{padding:0;justify-content:center}.izgara .bu{outline:3px solid var(--red);outline-offset:2px}
+.sonuc{border-top:1px solid var(--line);padding:12px 0}

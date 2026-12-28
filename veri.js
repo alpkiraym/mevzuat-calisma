@@ -4,18 +4,18 @@
 // Soru satırı:  madde | soru | doğru seçenek | yanlış | yanlış | yanlış | gerekçe   (seçenekler ekranda karışık gelir)
 const MEVZUAT = "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatTertip=5&MevzuatNo=";
 const DERSLER = {
-  ANY: { ad: "Anayasa", kisa: "Anayasa", no: 2709 },
-  D633: { ad: "633 sayılı Diyanet Kanunu", kisa: "633", no: 633 },
-  D657: { ad: "657 sayılı Devlet Memurları Kanunu", kisa: "657", no: 657 },
-  D4483: { ad: "4483 sayılı Memur Yargılama Kanunu", kisa: "4483", no: 4483 },
-  TCK: { ad: "Türk Ceza Kanunu", kisa: "TCK", no: 5237 },
-  CMK: { ad: "Ceza Muhakemesi Kanunu", kisa: "CMK", no: 5271 },
-  RTY: { ad: "Rehberlik ve Teftiş Yönetmeliği", kisa: "Teftiş Yön." },
-  GCY: { ad: "Görev ve Çalışma Yönetmeliği", kisa: "Görev Yön." },
-  KKY: { ad: "Kur'an Kursları Yönetmeliği", kisa: "Kur'an Kursları Yön." },
-  ATY: { ad: "Atama ve Yer Değiştirme Yönetmeliği", kisa: "Atama Yön." },
-  DAY: { ad: "Disiplin Amirleri Yönetmeliği", kisa: "Disiplin Amirleri" },
-  HUY: { ad: "Hac ve Umre Yönetmeliği", kisa: "Hac ve Umre Yön." },
+  ANY: { ad: "Anayasa", metin: 1, kisa: "Anayasa", no: 2709 },
+  D633: { ad: "633 sayılı Diyanet Kanunu", metin: 1, kisa: "633", no: 633 },
+  D657: { ad: "657 sayılı Devlet Memurları Kanunu", metin: 1, kisa: "657", no: 657 },
+  D4483: { ad: "4483 sayılı Memur Yargılama Kanunu", metin: 1, kisa: "4483", no: 4483 },
+  TCK: { ad: "Türk Ceza Kanunu", metin: 1, kisa: "TCK", no: 5237 },
+  CMK: { ad: "Ceza Muhakemesi Kanunu", metin: 1, kisa: "CMK", no: 5271 },
+  RTY: { ad: "Rehberlik ve Teftiş Yönetmeliği", metin: 1, kisa: "Teftiş Yön." },
+  GCY: { ad: "Görev ve Çalışma Yönetmeliği", metin: 1, kisa: "Görev Yön." },
+  KKY: { ad: "Kur'an Kursları Yönetmeliği", metin: 1, kisa: "Kur'an Kursları Yön." },
+  ATY: { ad: "Atama ve Yer Değiştirme Yönetmeliği", metin: 1, kisa: "Atama Yön." },
+  DAY: { ad: "Disiplin Amirleri Yönetmeliği", metin: 1, kisa: "Disiplin Amirleri" },
+  HUY: { ad: "Hac ve Umre Yönetmeliği", metin: 1, kisa: "Hac ve Umre Yön." },
   AR: { ad: "Arapça", kisa: "Arapça" },
   DIN: { ad: "Dinî bilgiler", kisa: "Dinî bilgiler" }
 };
@@ -1059,15 +1059,16 @@ Akaid|“İki elçi arasında peygamberin mesajının ulaşmadığı dönem” a
 };
 
 // On haftalık program. Her haftada Pazartesi-Cumartesi için altı başlık.
+// m: o gün okunacak maddeler. "Günün soruları" ve "Günün dersini oku" bu aralığı kullanır.
 const HAFTALAR = [
- { k:"ANY", ad:"Seviye testi, Anayasa m.1-74", hedef:"Temel hakların sınırlanma ölçütlerini ezbere yazmak", g:["Seviye testi, ardından Anayasa m.1-11","Anayasa m.12-23","Anayasa m.24-34","Anayasa m.35-49","Anayasa m.50-65","Anayasa m.66-74 ve haftanın tekrarı"] },
- { k:"D633", ad:"Anayasa m.75-177, 633 sayılı Kanun", hedef:"633'teki kurul, üye ve süre sayılarını hatasız bilmek", g:["Anayasa m.75-100","Anayasa m.101-122","Anayasa m.123-137","Anayasa m.138-177","633 m.1-7","633 m.7/A ve sonrası"], kd:["ANY","ANY","ANY","ANY","D633","D633"] },
- { k:"D657", ad:"657 m.1-123: ödevler, yasaklar, atama, izin", hedef:"Ödev ve yasakları örnek olayda tanımak", g:["657 m.1-16","657 m.17-42","657 m.43-63","657 m.64-93","657 m.94-111: çekilme ve izinler","657 m.112-123 ve haftanın tekrarı"] },
- { k:"D4483", ad:"657 m.124-145: disiplin. 4483'ün tamamı", hedef:"Bir ihbarın izin ve disiplin yolunu şemayla anlatmak. 24 Ocak: ikinci seviye testi", g:["657 m.124-126","657 m.127-136","657 m.137-145","4483 m.1-6","4483 m.7 ve sonrası","Bir ihbarın izlediği yolu şemayla çizin"], kd:["D657","D657","D657","D4483","D4483","D4483"] },
- { k:"TCK", ad:"TCK m.1-75 ve m.247-266", hedef:"Zimmet, irtikâp, rüşvet ve m.257'yi ayırmak", g:["TCK m.1-23","TCK m.24-36","TCK m.37-60","TCK m.61-75","TCK m.247-256","TCK m.257-266"] },
- { k:"CMK", ad:"TCK m.267-298 ve CMK", hedef:"Soruşturmadan iddianameye süreci yazmak", g:["TCK m.267-298","CMK m.2 tanımlar, m.43-61 tanıklık","CMK m.62-73 bilirkişi, m.90-108 yakalama ve tutuklama","CMK m.116-135 arama, elkoyma, iletişim","CMK m.145-169 ifade, müdafi, soruşturma","CMK m.170-175 iddianame, m.223, m.231 HAGB"], kd:["TCK","CMK","CMK","CMK","CMK","CMK"] },
- { k:"RTY", ad:"Rehberlik ve Teftiş ile Görev ve Çalışma yönetmelikleri", hedef:"Müfettişin görev ve yetkilerini saymak", g:["Rehberlik ve Teftiş Yönetmeliği, ilk üçte bir","Rehberlik ve Teftiş Yönetmeliği, ikinci üçte bir","Rehberlik ve Teftiş Yönetmeliği, son üçte bir","Görev ve Çalışma Yönetmeliği, ilk üçte bir","Görev ve Çalışma Yönetmeliği, ikinci üçte bir","Görev ve Çalışma Yönetmeliği, son üçte bir"], kd:["RTY","RTY","RTY","GCY","GCY","GCY"], y:1 },
- { k:"KKY", ad:"Kur'an Kursları, Atama, Disiplin Amirleri, Hac ve Umre yönetmelikleri", hedef:"Her yönetmelikten bir sayfalık özet", g:["Kur'an Kursları Yönetmeliği (31.01.2026), ilk yarı","Kur'an Kursları Yönetmeliği, ikinci yarı","Atama ve Yer Değiştirme Yönetmeliği, ilk yarı","Atama ve Yer Değiştirme Yönetmeliği, ikinci yarı","Disiplin Amirleri Yönetmeliği","Hac ve Umre mevzuatı"], kd:["KKY","KKY","ATY","ATY","DAY","HUY"], y:1 },
+ { k:"ANY", ad:"Seviye testi, Anayasa m.1-74", hedef:"Temel hakların sınırlanma ölçütlerini ezbere yazmak", m:["0-11", "12-23", "24-34", "35-49", "50-65", "66-74"], g:["Seviye testi, ardından Anayasa m.1-11","Anayasa m.12-23","Anayasa m.24-34","Anayasa m.35-49","Anayasa m.50-65","Anayasa m.66-74 ve haftanın tekrarı"] },
+ { k:"D633", ad:"Anayasa m.75-177, 633 sayılı Kanun", hedef:"633'teki kurul, üye ve süre sayılarını hatasız bilmek", m:["75-100", "101-122", "123-137", "138-177", "1-7", "7/A-1999"], g:["Anayasa m.75-100","Anayasa m.101-122","Anayasa m.123-137","Anayasa m.138-177","633 m.1-7","633 m.7/A ve sonrası"], kd:["ANY","ANY","ANY","ANY","D633","D633"] },
+ { k:"D657", ad:"657 m.1-123: ödevler, yasaklar, atama, izin", hedef:"Ödev ve yasakları örnek olayda tanımak", m:["1-16", "17-42", "43-63", "64-93", "94-111", "112-123"], g:["657 m.1-16","657 m.17-42","657 m.43-63","657 m.64-93","657 m.94-111: çekilme ve izinler","657 m.112-123 ve haftanın tekrarı"] },
+ { k:"D4483", ad:"657 m.124-145: disiplin. 4483'ün tamamı", hedef:"Bir ihbarın izin ve disiplin yolunu şemayla anlatmak. 24 Ocak: ikinci seviye testi", m:["124-126", "127-136", "137-145", "1-6", "7-1999", "1-1999"], g:["657 m.124-126","657 m.127-136","657 m.137-145","4483 m.1-6","4483 m.7 ve sonrası","Bir ihbarın izlediği yolu şemayla çizin"], kd:["D657","D657","D657","D4483","D4483","D4483"] },
+ { k:"TCK", ad:"TCK m.1-75 ve m.247-266", hedef:"Zimmet, irtikâp, rüşvet ve m.257'yi ayırmak", m:["1-23", "24-36", "37-60", "61-75", "247-256", "257-266"], g:["TCK m.1-23","TCK m.24-36","TCK m.37-60","TCK m.61-75","TCK m.247-256","TCK m.257-266"] },
+ { k:"CMK", ad:"TCK m.267-298 ve CMK", hedef:"Soruşturmadan iddianameye süreci yazmak", m:["267-298", "2, 43-61", "62-73, 90-108", "116-135", "145-169", "170-175, 223, 231"], g:["TCK m.267-298","CMK m.2 tanımlar, m.43-61 tanıklık","CMK m.62-73 bilirkişi, m.90-108 yakalama ve tutuklama","CMK m.116-135 arama, elkoyma, iletişim","CMK m.145-169 ifade, müdafi, soruşturma","CMK m.170-175 iddianame, m.223, m.231 HAGB"], kd:["TCK","CMK","CMK","CMK","CMK","CMK"] },
+ { k:"RTY", ad:"Rehberlik ve Teftiş ile Görev ve Çalışma yönetmelikleri", hedef:"Müfettişin görev ve yetkilerini saymak", m:["1-19", "20-38", "39-57", "1-14", "15-28", "29-51"], g:["Rehberlik ve Teftiş Yönetmeliği, ilk üçte bir","Rehberlik ve Teftiş Yönetmeliği, ikinci üçte bir","Rehberlik ve Teftiş Yönetmeliği, son üçte bir","Görev ve Çalışma Yönetmeliği, ilk üçte bir","Görev ve Çalışma Yönetmeliği, ikinci üçte bir","Görev ve Çalışma Yönetmeliği, son üçte bir"], kd:["RTY","RTY","RTY","GCY","GCY","GCY"], y:1 },
+ { k:"KKY", ad:"Kur'an Kursları, Atama, Disiplin Amirleri, Hac ve Umre yönetmelikleri", hedef:"Her yönetmelikten bir sayfalık özet", m:["1-19", "20-39", "1-24", "25-48", "1-1999", "1-1999"], g:["Kur'an Kursları Yönetmeliği (31.01.2026), ilk yarı","Kur'an Kursları Yönetmeliği, ikinci yarı","Atama ve Yer Değiştirme Yönetmeliği, ilk yarı","Atama ve Yer Değiştirme Yönetmeliği, ikinci yarı","Disiplin Amirleri Yönetmeliği","Hac ve Umre mevzuatı"], kd:["KKY","KKY","ATY","ATY","DAY","HUY"], y:1 },
  { k:"ANY", ad:"Bütün kanunların ikinci turu, yanlış defteri", hedef:"İlk deneme: tam yazılı, süreli", g:["Anayasa ikinci tur","633 ikinci tur","657 ikinci tur","4483 ikinci tur","TCK ikinci tur","CMK ikinci tur"], kd:["ANY","D633","D657","D4483","TCK","CMK"] },
  { k:"ANY", ad:"Yalnızca zayıf çıkan konular", hedef:"İkinci deneme, hafta ortasında", g:["En zayıf ders","İkinci zayıf ders","İkinci deneme, tam yazılı ve süreli","Denemenin yanlışları","Süre ve sayı kartları","Hafif tekrar"] }
 ];
