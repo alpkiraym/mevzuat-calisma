@@ -1,5 +1,6 @@
 {
 const $ = i => document.getElementById(i), ana = $("ana");
+const kap = $("kap") || document.scrollingElement;
 const GUN = 864e5, ARALIK = [0, 1, 3, 7, 14, 30], ANAHTAR = "mevzuat-defteri";
 const AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
 const GUNLER = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
@@ -147,7 +148,7 @@ function kartCiz() {
 
 // ---- Sorular ----
 let sSec = [], sMod = "karisik", sAdet = 10, sSure = false, T = null;
-const testAc = l => { T = { l: l.map(q => ({ q, s: karistir(q.o.map((_, j) => j)) })), i: 0, c: [], v: null }; if (location.hash === "#sorular") { soruCiz(); scrollTo(0, 0); } else location.hash = "sorular"; };
+const testAc = l => { T = { l: l.map(q => ({ q, s: karistir(q.o.map((_, j) => j)) })), i: 0, c: [], v: null }; if (location.hash === "#sorular") { soruCiz(); kap.scrollTo(0, 0); } else location.hash = "sorular"; };
 const cozulmemis = l => karistir(l).sort((a, b) => !!S.q[a.id] - !!S.q[b.id]);
 const tekil = l => [...new Set(l)];
 // Günün maddeleri önce gelir; araya en çok üç eski yanlış girer, yer kalırsa aynı kanunun kalanıyla dolar.
@@ -201,7 +202,7 @@ const SINAV = "mevzuat-sinav";
 let saat;
 const sinavOku = () => { try { const x = JSON.parse(localStorage.getItem(SINAV)); return x && Array.isArray(x.l) && x.l.length ? x : null; } catch { return null; } };
 const sinavYaz = () => { try { T?.sinav ? localStorage.setItem(SINAV, JSON.stringify({ bitis: T.bitis, i: T.i, l: T.l.map(x => [x.q.id, x.s, x.v]) })) : localStorage.removeItem(SINAV); } catch {} };
-function sinavAc() { if (location.hash === "#sorular") { soruCiz(); scrollTo(0, 0); } else location.hash = "sorular"; }
+function sinavAc() { if (location.hash === "#sorular") { soruCiz(); kap.scrollTo(0, 0); } else location.hash = "sorular"; }
 function sinavBasla(l, dk) { T = { sinav: true, bitis: Date.now() + dk * 6e4, l: l.map(q => ({ q, s: karistir(q.o.map((_, j) => j)), v: null })), i: 0, c: [] }; sinavYaz(); sinavAc(); }
 function sinavDon() {
   const x = sinavOku(), l = x.l.map(([id, s, v]) => ({ q: sorular.find(q => q.id === id), s, v })).filter(y => y.q);
@@ -211,7 +212,7 @@ function sinavBitir(sure) {
   clearInterval(saat);
   T.l.forEach(x => { const ok = x.v === 0; T.c.push({ q: x.q, ok, v: x.v }); if (x.v !== null) cevapla(x.q, ok); });
   T.sinav = false; T.ozet = true; T.i = T.l.length; T.v = null; sinavYaz();
-  if (yer() === "sorular") { soruCiz(); scrollTo(0, 0); }
+  if (yer() === "sorular") { soruCiz(); kap.scrollTo(0, 0); }
   if (sure) bildir("Süre doldu, test değerlendirildi.");
 }
 const kalanSure = () => { const k = Math.max(0, Math.ceil((T.bitis - Date.now()) / 1000)); return `${k / 60 | 0}:${String(k % 60).padStart(2, "0")}`; };
@@ -227,7 +228,7 @@ function sinavCiz() {
   <h2>Sorular</h2><div class="izgara">${T.l.map((x, i) => `<button class="${x.v === null ? "ince" : ""}${i === T.i ? " bu" : ""}" data-i="${i}" aria-label="Soru ${i + 1}${x.v === null ? ", boş" : ", işaretli"}">${i + 1}</button>`).join("")}</div>
   <div class="sira"><button class="kir" id="bitir">Testi bitir</button></div>`;
   ana.querySelectorAll(".o").forEach(b => b.onclick = () => { const j = +b.dataset.j; T.l[T.i].v = T.l[T.i].v === j ? null : j; sinavYaz(); sinavCiz(); ana.querySelector(`[data-j="${j}"]`).focus({ preventScroll: true }); });
-  const gec = i => { T.i = i; sinavYaz(); sinavCiz(); scrollTo(0, 0); };
+  const gec = i => { T.i = i; sinavYaz(); sinavCiz(); kap.scrollTo(0, 0); };
   $("geri").onclick = () => gec(T.i - 1); $("ileri").onclick = () => gec(T.i + 1);
   ana.querySelectorAll("[data-i]").forEach(b => b.onclick = () => gec(+b.dataset.i));
   let emin = false; $("bitir").onclick = () => { const bos = T.l.length - T.l.filter(x => x.v !== null).length; if (bos && !emin) { emin = true; $("bitir").textContent = `${bos} soru boş. Yine de bitir`; return; } sinavBitir(false); };
@@ -255,7 +256,7 @@ function soruCiz() {
   (v !== null ? `<div class="blok" id="ger" tabindex="-1"><p><span class="${v ? "no" : "ok"}">${v ? "Yanlış." : "Doğru."}</span> ${v ? "Doğru cevap: " + yaz(q.o[0]) + ". " : ""}${yaz(q.n)}</p><p>${maddeBag(q)}</p></div><button class="tam" id="ileri">${T.i + 1 < T.l.length ? "Sonraki soru" : "Sonucu gör"}</button>` : "") +
   `<div class="sira"><button class="ince" id="cik">Testi bırak</button></div>`;
   ana.querySelectorAll(".o").forEach(b => b.onclick = () => { T.v = +b.dataset.j; const ok = T.v === 0; T.c.push({ q, ok }); cevapla(q, ok); soruCiz(); $("ger").focus({ preventScroll: true }); $("ileri").scrollIntoView({ block: "nearest" }); });
-  if ($("ileri")) $("ileri").onclick = () => { T.i++; T.v = null; soruCiz(); scrollTo(0, 0); };
+  if ($("ileri")) $("ileri").onclick = () => { T.i++; T.v = null; soruCiz(); kap.scrollTo(0, 0); };
   $("cik").onclick = () => { if (T.c.length) { T.l.length = T.c.length; T.i = T.l.length; T.v = null; } else T = null; ciz(); };
 }
 
@@ -329,7 +330,7 @@ function okumaCiz(d, K, yol) {
     <div class="sira">${sr.length ? `<button id="cozb">Bu ${tek ? "maddeden" : "konudan"} soru çöz (${sr.length})</button>` : ""}${tek && kendi >= 0 ? `<a class="dugme ince" href="#kanun/${d}/${yolAc(B[kendi].a)}">Konunun tamamı</a>` : ""}${T ? `<a class="dugme ince" href="#sorular">Teste dön</a>` : ""}<a class="dugme ince" href="#kanun/${d}">Bütün konular</a></div>
     <div class="gecis">${once ? `<a href="${bag(once)}">‹ ${kac(ad(once))}</a>` : "<span></span>"}${sonra ? `<a href="${bag(sonra)}">${kac(ad(sonra))} ›</a>` : ""}</div>`;
     // Yazı boyu ya da görünüm değişince ekrandaki madde yerinde kalsın
-    const koru = f => { const m = [...ana.querySelectorAll(".madde")].find(e => e.getBoundingClientRect().bottom > 80), id = m?.id, y = m?.getBoundingClientRect().top; f(); yaziSakla(); ciz1(); if (id && scrollY > 200) scrollBy(0, $(id).getBoundingClientRect().top - y); };
+    const koru = f => { const m = [...ana.querySelectorAll(".madde")].find(e => e.getBoundingClientRect().bottom > 80), id = m?.id, y = m?.getBoundingClientRect().top; f(); yaziSakla(); ciz1(); if (id && kap.scrollTop > 200) kap.scrollBy(0, $(id).getBoundingClientRect().top - y); };
     $("kucult").onclick = () => { koru(() => boy--); (boy ? $("kucult") : $("buyut")).focus({ preventScroll: true }); };
     $("buyut").onclick = () => { koru(() => boy++); (boy < BOY.length - 1 ? $("buyut") : $("kucult")).focus({ preventScroll: true }); };
     ana.querySelectorAll("[name=gor]").forEach(c => c.onchange = () => { koru(() => gorunum = c.value); $("gor-" + gorunum).focus({ preventScroll: true }); });
@@ -399,7 +400,7 @@ async function git() {
     try { const n = await kodAl(k); ciz(); bildir(`${n} kayıt bu cihaza eklendi.`); } catch { ciz(); bildir("Taşıma bağlantısı eksik veya bozuk."); }
     return;
   }
-  scrollTo(0, 0); ciz();
+  kap.scrollTo(0, 0); ciz();
 }
 addEventListener("hashchange", git);
 // Gece yarısı geçince veya sekmeye dönünce günü tazele
