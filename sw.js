@@ -1,6 +1,6 @@
 // Önce ağdan dener, bağlantı yoksa son kaydedilen sürümü açar.
-const AD = "defter-3", M = ["ANY", "D633", "D657", "D4483", "TCK", "CMK", "RTY", "GCY", "KKY", "ATY", "DAY", "HUY"],
-  D = ["./", "stil.css?v=3", "veri.js?v=3", "aksam.js?v=3", "uygulama.js?v=3", ...M.flatMap(k => [`metin/${k}.js`, `anlatim/${k}.js`]), "desen.svg", "simge.svg", "manifest.webmanifest"];
+const AD = "defter-4", M = ["ANY", "D633", "D657", "D4483", "TCK", "CMK", "RTY", "GCY", "KKY", "ATY", "DAY", "HUY"],
+  D = ["./", "stil.css?v=4", "veri.js?v=4", "aksam.js?v=4", "uygulama.js?v=4", ...M.flatMap(k => [`metin/${k}.js`, `anlatim/${k}.js`]), "desen.svg", "simge.svg", "manifest.webmanifest"];
 self.addEventListener("install", e => e.waitUntil(caches.open(AD).then(c => c.addAll(D)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith("defter-") && x !== AD).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {

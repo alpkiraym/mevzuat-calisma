@@ -74,6 +74,7 @@ function plan(d) {
     ? [["y", "Kompozisyon", KONULAR[h] + (h ? "" : " Bu konuyu yeniden yazın.") + " 60 dakika yazın, 30 dakika düzeltin.", 90], ["t", h === 8 ? "İlk deneme ve yanlışların analizi" : "Test ve yanlışların analizi", "40 soru, 45 dakika. Gerekçeler test bitince açılır, kalan sürede yanlışların maddesini okuyun.", 90]]
     : [["m", H.g[g], "Maddeyi okuyun, kapatıp özetini kendi cümlenizle yazın.", 110], ["a", "Arapça", g % 2 ? "Dil bilgisi" : "Metin çevirisi", 20], ["s", "Sözlü dersi", "Tilavet ve meal, ardından " + SOZLU[g][h % SOZLU[g].length].replace(/^[A-ZİŞ](?!ürk)/, c => c.toLocaleLowerCase("tr")) + ".", 30], ["r", "Kaynaksız hatırlama", "Önceki günün maddelerini bakmadan söyleyin, sonra kartları çevirin.", 20]];
   p.ders = g === 6 ? H.k : H.kd ? H.kd[g] : H.k;
+  p.konu = g === 6 ? "" : SOZLU[g][h % SOZLU[g].length];
   return p;
 }
 const yapilan = d => { const p = plan(d); if (!p.is) return 0; const t = metin(d); return p.is.reduce((x, i) => x + (S.g[t + i[0]]?.[0] ? i[3] : 0), 0); };
@@ -93,23 +94,91 @@ function cevapla(q, ok) {
 }
 const baslik = (u, b, a) => { $("ust").textContent = u; $("baslik").textContent = b; $("alt").textContent = a; };
 
-// ---- Bugün ----
+// ---- Günün sırası: ders, Arapça, sözlü ve hatırlama birbirine bağlanır ----
 let gosterilen = null;
+const dersAdres = p => `#kanun/${p.ders}${p.H.m?.[p.g] ? "/" + yolAc(p.H.m[p.g]) : ""}`;
+const isAdres = (p, i) => i === "m" ? dersAdres(p) : "#is/" + i;
+const programGunu = () => { const d = gosterilen || bugun(), p = plan(d); return p.is && p.g < 6 ? { p, k: metin(d) } : null; };
+// Önce bu işten sonrakiler, onlar bittiyse başta atlanmış olanlar
+const siradaki = (p, k, i) => { const n = p.is.findIndex(x => x[0] === i); return [...p.is.slice(n + 1), ...p.is.slice(0, Math.max(n, 0))].find(x => !S.g[k + x[0]]?.[0]); };
+function siraDugme(i) {
+  const G = programGunu(); if (!G) return "";
+  const s = siradaki(G.p, G.k, i), bitti = S.g[G.k + i]?.[0];
+  return `<div class="blok"><p><strong>${bitti ? "Bu iş tamamlandı." : "Günün programı"}</strong></p><p>${s ? `Sırada ${kac(s[1])} var, ${s[3]} dakika.` : "Bu, bugünün son işi."}</p><button class="tam" id="sirada">${bitti ? "" : "Bitirdim, "}${s ? (bitti ? "Sıradaki: " : "sıradaki: ") + kac(s[1]) : bitti ? "Günün programına dön" : "günü tamamla"}</button></div>`;
+}
+function siraBagla(i, once) {
+  if (!$("sirada")) return;
+  $("sirada").onclick = () => {
+    const { p, k } = programGunu(), s = siradaki(p, k, i);
+    if (!S.g[k + i]?.[0]) koy("g", k + i, 1);
+    once?.(); location.hash = s ? isAdres(p, s[0]) : "#bugun";
+  };
+}
+// Biten iş kendiliğinden kaydedilir. Kullanıcı işareti elle kaldırdıysa bir daha konmaz, düğmeyle konur.
+function oto(k, i, m) {
+  if (S.g[k + i]) return false;
+  koy("g", k + i, 1); bildir(m + " bitti, kaydedildi.");
+  const kutu = $("sirada")?.closest(".blok"); if (kutu && programGunu()?.k === k) { kutu.outerHTML = siraDugme(i); siraBagla(i, () => { if (yer() === "sorular") T = null; if (yer() === "kartlar") O = null; }); }
+  return true;
+}
+// Dersin sonu ekrana gelince okundu sayılır; hızla dibe kaydırmak sayılmasın diye sayfa en az OKUMA kadar açık kalmalıdır.
+const OKUMA = 3e4; let gozcu = null, okuBasi = { h: "", z: 0 };
+function okumayiIzle(k, son) {
+  gozcu?.disconnect(); if (!k || S.g[k + "m"]) return;
+  const h = location.hash; if (okuBasi.h !== h) okuBasi = { h, z: Date.now() };
+  let z; gozcu = new IntersectionObserver(([e]) => {
+    clearTimeout(z); if (!e.isIntersecting) return;
+    z = setTimeout(() => { if (location.hash === h) { gozcu.disconnect(); oto(k, "m", "Ders"); } }, Math.max(0, OKUMA - (Date.now() - okuBasi.z)));
+  });
+  gozcu.observe(son);
+}
+const KONU_SORU = { "Tefsir": ["Tefsir", "Kur'an"], "Akaid": ["Akaid", "Mezhepler"], "Tefsir usulü": ["Usul"], "Hadis usulü": ["Usul"], "Fıkıh usulü": ["Usul"] };
+function sayfaIs() {
+  const G = programGunu(), i = location.hash.split("/")[1], x = G && i !== "m" && G.p.is.find(x => x[0] === i);
+  if (!x) { location.replace("#bugun"); return; }
+  const { p, k } = G, dun = p.n > 0 ? plan(ekle(tarih(k), p.g ? -1 : -2)) : null;
+  baslik(`Günün programı, ${p.is.indexOf(x) + 1} / ${p.is.length}`, x[1], `${x[3]} dakika`);
+  let ic = "", l = [];
+  if (i === "a") {
+    const once = p.g % 2 ? ["Nahiv", "Sarf", "Belâgat"] : ["Çeviri", "Ayet", "Kelime"];
+    const ar = cozulmemis(sorular.filter(q => q.d === "AR"));
+    l = [...ar.filter(q => once.includes(q.m)), ...ar.filter(q => !once.includes(q.m))].slice(0, 10);
+    ic = `<p>Bugünkü konu: <strong>${p.g % 2 ? "dil bilgisi" : "metin çevirisi"}</strong>. Soruları çözün, yanlış yaptığınız kuralı deftere bir örnekle yazın.</p><div class="sira"><button class="ince" id="isle">Arapça sorusu çöz (${l.length})</button></div>`;
+  } else if (i === "s") {
+    l = cozulmemis(sorular.filter(q => q.d === "DIN" && (KONU_SORU[p.konu] || [p.konu]).includes(q.m))).slice(0, 10);
+    ic = `<p>Önce bir sayfa tilavet edin ve mealini okuyun. Ardından bugünkü konuya geçin: <strong>${kac(p.konu)}</strong>. Bir başlığı sınavdaymış gibi sesli anlatın.</p>${l.length ? `<div class="sira"><button class="ince" id="isle">${/usulü$/.test(p.konu) ? "Usul" : kac(p.konu)} sorusu çöz (${l.length})</button></div>` : ""}`;
+  } else {
+    l = [...karistir(bekleyen()), ...yeni([dun?.ders || p.ders]).slice(0, 10)];
+    ic = `<p>${dun ? "Önceki dersin maddelerini metne bakmadan söyleyin. Takıldığınız yerde metni açın." : "Bugün okuduğunuz maddeleri metne bakmadan söyleyin."} Sonra kartları çevirin.</p><div class="sira"><a class="dugme ince" href="${dersAdres(dun || p)}">${dun ? "Önceki dersi aç" : "Dersi aç"}</a>${l.length ? `<button class="ince" id="isle">Kart çevir (${l.length})</button>` : ""}</div>`;
+  }
+  ana.innerHTML = ic + siraDugme(i) + `<div class="sira"><a class="dugme ince" href="#bugun">Günün programı</a></div>`;
+  if ($("isle")) $("isle").onclick = () => { if (i === "r") { O = { l, bil: 0, top: l.length, ac: false, is: i }; location.hash = "kartlar"; } else testAc(l, i); };
+  siraBagla(i);
+}
+
+// ---- Bugün ----
 function sayfaBugun() {
   const t = bugun(), d = gosterilen || t, p = plan(d), k = metin(d), uzak = fark(d, t);
   if (p.is) baslik(`${p.h + 1}. hafta, ${p.n + 1}. gün`, p.g === 6 ? "Yazı ve test günü" : p.H.g[p.g], "Hafta sonu hedefi: " + p.H.hedef);
   else baslik("On haftalık program", p.n < 0 ? `Program ${uzun(baslangic())} günü başlıyor` : "Program tamamlandı", p.n < 0 ? "O güne kadar kartlara göz atabilirsiniz." : "Kartlar ve sorularla tekrara devam edin.");
+  const ilk = p.is && siradaki(p, k);
   const top = p.is ? p.is.reduce((x, i) => x + i[3], 0) : 0, yap = yapilan(d), b = bekleyen().length, y = gelen().length, gs = p.is && p.g < 6 ? gunSoru(p.H, p.g).length : 0;
+  // Programın başından düne kadar yarım kalan günler; seçilince o günün dersi ve sırası açılır
+  const eksik = uzak ? [] : Array.from({ length: Math.max(0, Math.min(p.n, 70)) }, (_, i) => ekle(baslangic(), i)).filter(x => plan(x).is.some(i => !S.g[metin(x) + i[0]]?.[0]));
   ana.innerHTML = `<div class="gun"><button class="ince" id="once" aria-label="Önceki gün">‹</button><h2>${uzun(d)}${uzak ? "" : ", bugün"}</h2><button class="ince" id="sonra" aria-label="Sonraki gün">›</button></div>` +
   (uzak ? `<div class="sira" style="justify-content:center"><button class="ince" id="don">Bugüne dön</button></div>` : "") +
-  (p.is ? `<div class="bar" role="img" aria-label="${top} dakikanın ${yap} dakikası tamam"><i style="width:${100 * yap / top}%"></i></div><p class="not">${yap} / ${top} dakika tamamlandı</p>` +
+  (p.is ? `<div class="bar" role="img" aria-label="${top} dakikanın ${yap} dakikası tamam"><i style="width:${100 * yap / top}%"></i></div><p class="not">${yap} / ${top} dakika tamamlandı. Biten iş kendiliğinden işaretlenir.</p>` +
     p.is.map(([i, ad, ac, dk]) => `<label class="is${S.g[k + i]?.[0] ? " bitti" : ""}"><input type="checkbox" id="is-${i}" data-is="${k + i}"${S.g[k + i]?.[0] ? " checked" : ""}><span><b>${yaz(ad)}</b>${yaz(ac)}</span><i>${dk} dk</i></label>`).join("") : "") +
-  `<div class="sira">${p.is && p.g < 6 ? `<a class="dugme" href="#kanun/${p.ders}${p.H.m?.[p.g] ? "/" + p.H.m[p.g].replace(/\//g, "") : ""}">Günün dersini oku</a>` : ""}${p.is ? `<button${p.g === 6 ? "" : ` class="ince"`} id="coz">${p.g === 6 ? (sinavOku() ? "Süreli teste dön" : "Süreli teste başla") : gs ? `Günün soruları (${gs})` : "Soru çöz"}</button>` : ""}<a class="dugme ince" href="#kartlar">${b ? b + " kartın tekrarı geldi" : "Kart çalış"}</a>${y ? `<button class="ince" id="tek">${y} yanlışın tekrarı geldi</button>` : ""}</div>` +
+  `<div class="sira">${p.is && p.g < 6 ? (ilk && ilk[0] !== "m" ? `<a class="dugme" href="${isAdres(p, ilk[0])}">Sıradaki: ${kac(ilk[1])}</a>` : "") + `<a class="dugme${ilk && ilk[0] !== "m" ? " ince" : ""}" href="${dersAdres(p)}">Günün dersini oku</a>` : ""}${p.is ? `<button${p.g === 6 ? "" : ` class="ince"`} id="coz">${p.g === 6 ? (sinavOku() ? "Süreli teste dön" : "Süreli teste başla") : gs ? `Günün soruları (${gs})` : "Soru çöz"}</button>` : ""}<a class="dugme ince" href="#kartlar">${b ? b + " kartın tekrarı geldi" : "Kart çalış"}</a>${y ? `<button class="ince" id="tek">${y} yanlışın tekrarı geldi</button>` : ""}</div>` +
+  (p.n < 0 ? `<div class="sira"><button id="ilkgun">İlk günün programını aç</button></div>` : "") +
+  (eksik.length ? `<h2>Eksik kalan günler</h2><div class="liste">${eksik.slice(-7).map(x => { const q = plan(x); return `<button class="ince eksik" data-gun="${metin(x)}"><b>${uzun(x)}</b><span>${q.g === 6 ? "Yazı ve test" : kac(q.H.g[q.g])}, ${q.is.reduce((t, i) => t + i[3], 0) - yapilan(x)} dakika kaldı</span></button>`; }).join("")}</div>` : "") +
   `<h2>On haftalık program</h2><table><tbody>${HAFTALAR.map((H, i) => { const x = ekle(baslangic(), 7 * i); return `<tr${p.h === i ? ' class="simdi"' : ""}><td>${x.getDate()} ${AYLAR[x.getMonth()].slice(0, 3)}</td><td>${kac(H.ad)}</td></tr>`; }).join("")}</tbody></table>`;
   $("once").onclick = () => { gosterilen = ekle(d, -1); ciz(); };
   $("sonra").onclick = () => { gosterilen = ekle(d, 1); ciz(); };
+  if ($("ilkgun")) $("ilkgun").onclick = () => { gosterilen = baslangic(); ciz(); };
+  ana.querySelectorAll("[data-gun]").forEach(b => b.onclick = () => { gosterilen = tarih(b.dataset.gun); ciz(); kap.scrollTo(0, 0); });
   if ($("don")) $("don").onclick = () => { gosterilen = null; ciz(); };
-  if ($("coz")) $("coz").onclick = () => p.g === 6 ? (sinavOku() ? sinavDon() : sinavBasla(pazarSorulari(p), 45)) : testAc(gununTesti(p));
+  if ($("coz")) $("coz").onclick = () => p.g === 6 ? (sinavOku() ? sinavDon() : sinavBasla(pazarSorulari(p), 45)) : testAc(gununTesti(p), "m");
   if ($("tek")) $("tek").onclick = () => testAc(gelen().slice(0, 20));
   ana.querySelectorAll("[data-is]").forEach(c => c.onchange = () => { koy("g", c.dataset.is, c.checked ? 1 : 0); const o = c.id; sayfaBugun(); $(o).focus(); });
 }
@@ -134,7 +203,7 @@ function sayfaKartlar() {
 }
 function kartCiz() {
   const k = O.l[0];
-  if (!k) { baslik("Aralıklı tekrar", "Oturum bitti", `${O.top} kart tamamlandı.`); ana.innerHTML = `<div class="sira"><button id="bit">Yeni oturum</button><a class="dugme ince" href="#sorular">Soru çöz</a></div>`; $("bit").onclick = () => { O = null; ciz(); }; $("bit").focus(); return; }
+  if (!k) { baslik("Aralıklı tekrar", "Oturum bitti", `${O.top} kart tamamlandı.`); ana.innerHTML = (O.is ? siraDugme(O.is) : "") + `<div class="sira"><button${O.is ? ` class="ince"` : ""} id="bit">Yeni oturum</button><a class="dugme ince" href="#sorular">Soru çöz</a></div>`; $("bit").onclick = () => { O = null; ciz(); }; if (O.is) { siraBagla(O.is, () => { O = null; }); const G = programGunu(); if (G) oto(G.k, O.is, "Kaynaksız hatırlama"); } ($("sirada") || $("bit")).focus(); return; }
   baslik("Aralıklı tekrar", DERSLER[k.d].ad, `${O.bil} / ${O.top} kart tamam`);
   ana.innerHTML = `<div class="bar"><i style="width:${100 * O.bil / O.top}%"></i></div><div class="kart"><p class="m">${kac(kaynak(k))}</p><p class="s">${yaz(k.s)}</p>${O.ac ? `<p class="c" id="cvp" tabindex="-1">${yaz(k.c)}</p>` : ""}</div>` +
   (O.ac ? `<div class="iki"><button class="kir" id="yok">Bilemedim</button><button id="var">Bildim</button></div>` : `<button class="tam" id="ac">Cevabı göster</button>`) + `<div class="sira"><button class="ince" id="cik">Oturumu bitir</button></div>`;
@@ -148,7 +217,7 @@ function kartCiz() {
 
 // ---- Sorular ----
 let sSec = [], sMod = "karisik", sAdet = 10, sSure = false, T = null;
-const testAc = l => { T = { l: l.map(q => ({ q, s: karistir(q.o.map((_, j) => j)) })), i: 0, c: [], v: null }; if (location.hash === "#sorular") { soruCiz(); kap.scrollTo(0, 0); } else location.hash = "sorular"; };
+const testAc = (l, is) => { T = { is, l: l.map(q => ({ q, s: karistir(q.o.map((_, j) => j)) })), i: 0, c: [], v: null }; if (location.hash === "#sorular") { soruCiz(); kap.scrollTo(0, 0); } else location.hash = "sorular"; };
 const cozulmemis = l => karistir(l).sort((a, b) => !!S.q[a.id] - !!S.q[b.id]);
 const tekil = l => [...new Set(l)];
 // Günün maddeleri önce gelir; araya en çok üç eski yanlış girer, yer kalırsa aynı kanunun kalanıyla dolar.
@@ -213,6 +282,9 @@ function sinavBitir(sure) {
   T.l.forEach(x => { const ok = x.v === 0; T.c.push({ q: x.q, ok, v: x.v }); if (x.v !== null) cevapla(x.q, ok); });
   T.sinav = false; T.ozet = true; T.i = T.l.length; T.v = null; sinavYaz();
   if (yer() === "sorular") { soruCiz(); kap.scrollTo(0, 0); }
+  // Pazar testi en az yarısı cevaplandıysa günün işi sayılır
+  const d = gosterilen || bugun(), p = plan(d);
+  if (p.g === 6 && T.c.length >= 40 && T.c.filter(c => c.v !== null).length * 2 >= T.c.length) oto(metin(d), "t", "Test");
   if (sure) bildir("Süre doldu, test değerlendirildi.");
 }
 const kalanSure = () => { const k = Math.max(0, Math.ceil((T.bitis - Date.now()) / 1000)); return `${k / 60 | 0}:${String(k % 60).padStart(2, "0")}`; };
@@ -243,9 +315,14 @@ function soruCiz() {
     T.c.forEach(c => { const g = gr[DERSLER[c.q.d].kisa] ||= [0, 0]; g[1]++; g[0] += c.ok; });
     baslik("Sonuç", `${T.c.length} soruda ${d} doğru`, `Başarı: %${Math.round(100 * d / T.c.length)}`);
     ana.innerHTML = Object.entries(gr).map(([a, g]) => `<div class="ders"><span>${kac(a)}</span><span class="bar"><i style="width:${100 * g[0] / g[1]}%"></i></span><strong>${g[0]}/${g[1]}</strong></div>`).join("") +
-    (y.length ? `<h2>Tekrar edilecek maddeler</h2>${T.ozet ? "" : `<p class="not">Bu sorular 1, 3, 7 ve 14 gün arayla yeniden sorulur.</p>`}${y.map(c => `<div class="sonuc"><p><strong>${kok(c.q.s)}</strong></p>${T.ozet ? `<p class="no">${c.v === null ? "Boş bıraktınız." : "Cevabınız: " + yaz(c.q.o[c.v])}</p>` : ""}<p class="ok">Doğrusu: ${yaz(c.q.o[0])}</p><p>${yaz(c.q.n)}</p><p>${maddeBag(c.q)}</p></div>`).join("")}` : "") +
-    `<div class="sira"><button id="bit">Yeni test</button><button class="ince" id="kop">Sonucu kopyala</button></div><textarea id="elle" readonly hidden aria-label="Kopyalanacak metin"></textarea>`;
+    (y.length ? `<h2>Tekrar edilecek maddeler</h2>${T.ozet ? "" : `<p class="not">Bu sorular 1, 3, 7 ve 14 gün arayla yeniden sorulur.</p>`}${y.map(c => `<div class="sonuc"><p><strong>${kok(c.q.s)}</strong></p>${T.ozet ? `<p class="no">${c.v === null ? "Boş bıraktınız." : "Cevabınız: " + yaz(c.q.o[c.v])}</p>` : ""}<p class="ok">Doğrusu: ${yaz(c.q.o[0])}</p><p>${yaz(c.q.n)}</p><p>${maddeBag(c.q)}</p></div>`).join("")}` : "") + (T.is ? siraDugme(T.is) : "") +
+    `<div class="sira"><button id="bit"${T.is ? ` class="ince"` : ""}>Yeni test</button><button class="ince" id="kop">Sonucu kopyala</button></div><textarea id="elle" readonly hidden aria-label="Kopyalanacak metin"></textarea>`;
     $("bit").onclick = () => { T = null; ciz(); };
+    if (T.is) {
+      siraBagla(T.is, () => { T = null; });
+      const G = programGunu();
+      if (G && !T.yarim && (T.is !== "m" || !G.p.H.m?.[G.p.g])) oto(G.k, T.is, G.p.is.find(i => i[0] === T.is)[1]);
+    }
     $("kop").onclick = () => kopyala(`Test sonucu: ${d}/${T.c.length}\n` + Object.entries(gr).map(([a, g]) => `${a}: ${g[0]}/${g[1]}`).join("\n") + `\nYanlışlar: ${y.map(c => kaynak(c.q)).join(", ") || "yok"}`, "Sonuç kopyalandı.");
     return;
   }
@@ -257,7 +334,7 @@ function soruCiz() {
   `<div class="sira"><button class="ince" id="cik">Testi bırak</button></div>`;
   ana.querySelectorAll(".o").forEach(b => b.onclick = () => { T.v = +b.dataset.j; const ok = T.v === 0; T.c.push({ q, ok }); cevapla(q, ok); soruCiz(); $("ger").focus({ preventScroll: true }); $("ileri").scrollIntoView({ block: "nearest" }); });
   if ($("ileri")) $("ileri").onclick = () => { T.i++; T.v = null; soruCiz(); kap.scrollTo(0, 0); };
-  $("cik").onclick = () => { if (T.c.length) { T.l.length = T.c.length; T.i = T.l.length; T.v = null; } else T = null; ciz(); };
+  $("cik").onclick = () => { if (T.c.length) { T.yarim = T.c.length < T.l.length; T.l.length = T.c.length; T.i = T.l.length; T.v = null; } else T = null; ciz(); };
 }
 
 // ---- Kanunlar: metin/ ve anlatim/ dosyaları yalnızca açılan kanun için yüklenir ----
@@ -322,19 +399,25 @@ function okumaCiz(d, K, yol) {
   if (!sec.length) { location.replace("#kanun/" + d); return; }
   const kendi = B.findIndex(b => aralik(b.a)(sec[0].n)), b = tek ? null : B[j], sr = sorular.filter(q => q.d === d && sec.some(a => sirano(a.n) === sirano(q.m)));
   const x = K.madde.indexOf(sec[0]), once = tek ? K.madde[x - 1] : B[j - 1], sonra = tek ? K.madde[x + 1] : B[j + 1], bag = y => `#kanun/${d}/${tek ? adres(y.n) : yolAc(y.a)}`, ad = y => tek ? maddeAdi(y) : y.ad;
+  // Açılan konu günün dersiyse sonda kanunun devamı değil, programdaki sıradaki iş gelir
+  const G = programGunu(), gunun = !!G && dersAdres(G.p) === `#kanun/${d}/${yol}`;
+  const gecmis = Array.from({ length: Math.max(0, Math.min(plan(bugun()).n + 1, 70)) }, (_, i) => ekle(baslangic(), i)).find(x => { const q = plan(x); return q.g < 6 && q.H.m?.[q.g] && dersAdres(q) === `#kanun/${d}/${yol}`; });
+  const okunan = gunun ? G.k : gecmis && metin(gecmis);
   baslik(DERSLER[d].ad, tek ? maddeAdi(sec[0]) : b?.ad || "Seçilen maddeler", "");
   const ciz1 = () => {
     ana.innerHTML = `<div class="ayar"><div class="sec" role="group" aria-label="Görünüm">${[["ikisi", "Anlatım ve metin"], ["metin", "Metin"], ["anlatim", "Anlatım"]].map(([v, t]) => `<label><input type="radio" name="gor" id="gor-${v}" value="${v}"${gorunum === v ? " checked" : ""}><span>${t}</span></label>`).join("")}</div>
     <div class="harf"><button class="ince" id="kucult" aria-label="Yazıyı küçült"${boy ? "" : " disabled"}>A−</button><button class="ince" id="buyut" aria-label="Yazıyı büyüt"${boy < BOY.length - 1 ? "" : " disabled"}>A+</button></div></div>
     <div class="oku" style="--boy:${BOY[boy]}px">${b?.giris ? `<div class="giris">${b.giris.split("¶").map(p => `<p>${yaz(p)}</p>`).join("")}</div>` : ""}${sec.map(a => a.x ? `<p class="kalkti" id="${adres(a.n)}">${maddeAdi(a)} yürürlükten kaldırıldı.</p>` : maddeCiz(a, K, d)).join("")}</div>
-    <div class="sira">${sr.length ? `<button id="cozb">Bu ${tek ? "maddeden" : "konudan"} soru çöz (${sr.length})</button>` : ""}${tek && kendi >= 0 ? `<a class="dugme ince" href="#kanun/${d}/${yolAc(B[kendi].a)}">Konunun tamamı</a>` : ""}${T ? `<a class="dugme ince" href="#sorular">Teste dön</a>` : ""}<a class="dugme ince" href="#kanun/${d}">Bütün konular</a></div>
-    <div class="gecis">${once ? `<a href="${bag(once)}">‹ ${kac(ad(once))}</a>` : "<span></span>"}${sonra ? `<a href="${bag(sonra)}">${kac(ad(sonra))} ›</a>` : ""}</div>`;
+    ${gunun ? siraDugme("m") : ""}<div class="sira">${sr.length ? `<button${gunun ? ` class="ince"` : ""} id="cozb">Bu ${tek ? "maddeden" : "konudan"} soru çöz (${sr.length})</button>` : ""}${tek && kendi >= 0 ? `<a class="dugme ince" href="#kanun/${d}/${yolAc(B[kendi].a)}">Konunun tamamı</a>` : ""}${T ? `<a class="dugme ince" href="#sorular">Teste dön</a>` : ""}<a class="dugme ince" href="#kanun/${d}">Bütün konular</a></div>
+    ${gunun ? "" : `<div class="gecis">${once ? `<a href="${bag(once)}">‹ ${kac(ad(once))}</a>` : "<span></span>"}${sonra ? `<a href="${bag(sonra)}">${kac(ad(sonra))} ›</a>` : ""}</div>`}`;
+    if (gunun) siraBagla("m");
+    okumayiIzle(okunan, ana.lastElementChild);
     // Yazı boyu ya da görünüm değişince ekrandaki madde yerinde kalsın
     const koru = f => { const m = [...ana.querySelectorAll(".madde")].find(e => e.getBoundingClientRect().bottom > 80), id = m?.id, y = m?.getBoundingClientRect().top; f(); yaziSakla(); ciz1(); if (id && kap.scrollTop > 200) kap.scrollBy(0, $(id).getBoundingClientRect().top - y); };
     $("kucult").onclick = () => { koru(() => boy--); (boy ? $("kucult") : $("buyut")).focus({ preventScroll: true }); };
     $("buyut").onclick = () => { koru(() => boy++); (boy < BOY.length - 1 ? $("buyut") : $("kucult")).focus({ preventScroll: true }); };
     ana.querySelectorAll("[name=gor]").forEach(c => c.onchange = () => { koru(() => gorunum = c.value); $("gor-" + gorunum).focus({ preventScroll: true }); });
-    if ($("cozb")) $("cozb").onclick = () => { testAc(cozulmemis(sr).slice(0, 20)); };
+    if ($("cozb")) $("cozb").onclick = () => { testAc(cozulmemis(sr).slice(0, 20), gunun ? "m" : undefined); };
   };
   ciz1();
 }
@@ -351,7 +434,8 @@ function sayfaKompozisyon() {
   <div class="blok"><h2>Bitirmeden bakın</h2><p>Ana düşünce girişte tek cümleyle söylendi mi? Her paragraf tek düşünce taşıyor mu? En az bir somut örnek var mı? Sonuç yeni bilgi getirmeden bağlıyor mu? “de/da”, “ki” ve kesme işaretlerini son okumada tek tek denetleyin.</p></div>`;
   const y = $("yazi"), h = yHafta; y.value = S.e[h]?.[0] || "";
   const guncel = () => $("kel").textContent = say() + " kelime"; guncel();
-  let z; y.oninput = () => { guncel(); S.e[h] = [y.value, Date.now()]; clearTimeout(z); z = setTimeout(kaydet, 400); };
+  const yaziGun = metin(ekle(baslangic(), 7 * h + 6));
+  let z; y.oninput = () => { guncel(); if (say() >= 250) oto(yaziGun, "y", "Yazı"); S.e[h] = [y.value, Date.now()]; clearTimeout(z); z = setTimeout(kaydet, 400); };
   $("once").onclick = () => { kaydet(); yHafta--; ciz(); }; $("sonra").onclick = () => { kaydet(); yHafta++; ciz(); };
   $("kop").onclick = () => kopyala(`Kompozisyon: ${KONULAR[h]}\n(${say()} kelime)\n\n${y.value}`, "Yazı kopyalandı.");
 }
@@ -388,11 +472,11 @@ function sayfaIlerleme() {
 }
 
 // ---- Yönlendirme ----
-const SAYFA = { bugun: sayfaBugun, kanun: sayfaKanun, kartlar: sayfaKartlar, sorular: sayfaSorular, kompozisyon: sayfaKompozisyon, ilerleme: sayfaIlerleme };
+const SAYFA = { bugun: sayfaBugun, is: sayfaIs, kanun: sayfaKanun, kartlar: sayfaKartlar, sorular: sayfaSorular, kompozisyon: sayfaKompozisyon, ilerleme: sayfaIlerleme };
 const yer = () => { const y = location.hash.slice(1).split("/")[0]; return SAYFA[y] ? y : "bugun"; };
 function ciz() {
   const y = yer(); SAYFA[y]();
-  document.querySelectorAll("nav a").forEach(a => a.hash === "#" + y ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  document.querySelectorAll("nav a").forEach(a => a.hash === "#" + (y === "is" ? "bugun" : y) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
 }
 async function git() {
   if (location.hash.startsWith("#t-")) {
