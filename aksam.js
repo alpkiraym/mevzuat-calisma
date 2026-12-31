@@ -20,5 +20,13 @@ ANY|15|15. maddenin yürürlükteki metninde, hakların durdurulabileceği hâll
 ANY|18|Hangisi 18. maddede zorla çalıştırma sayılmayan hâller arasında yer almaz?|Memurun geciken işler için ücretsiz çalıştırılması|Hükümlülük süresindeki çalıştırma|Tutukluluk süresindeki çalıştırma|Olağanüstü hâlde vatandaştan istenecek hizmet|Ülke ihtiyacının zorunlu kıldığı vatandaşlık ödevi niteliğindeki çalışma|Angarya yasaktır, istisnalar maddede sayılıdır.
 ANY|20|Yetkili merciin yazılı emriyle eşyaya el konulunca, karar kaç saat içinde hâkim onayına sunulur ve hâkim el koymadan itibaren kaç saat içinde kararını açıklar?|24 ve 48|48 ve 24|24 ve 24|48 ve 48|24 ve 72|Süre aşılırsa el koyma kendiliğinden kalkar.
 ANY|23|23. maddeye göre seyahat hürriyeti hangi amaçla sınırlanabilir?|Suç soruşturma ve kovuşturması|Kamu mallarını korumak|Sağlıklı ve düzenli kentleşme|Sosyal ve ekonomik gelişme|Genel ahlakın korunması|Suç işlenmesini önlemek de sayılır. Kentleşme, gelişme ve kamu malları yerleşme hürriyeti içindir.
-AR|Nahiv|لَيْسَ الْمُوَظَّفُ ..... عَنِ الْعَمَلِ boşluğuna hangisi gelir?|غَائِبًا|غَائِبٌ|غَائِبٍ|الْغَائِبُ|غَائِبُ|Leyse'nin haberi mansuptur.`
+AR|Nahiv|لَيْسَ الْمُوَظَّفُ ..... عَنِ الْعَمَلِ boşluğuna hangisi gelir?|غَائِبًا|غَائِبٌ|غَائِبٍ|الْغَائِبُ|غَائِبُ|Leyse'nin haberi mansuptur.`,
+"2026-12-30": `
+ANY|24|Din kültürü ve ahlak öğretimi hangi kurumlarda zorunlu derstir?|İlk ve ortaöğretim|Yalnız ilköğretim|Yalnız ortaöğretim|İlk, orta ve yükseköğretim|Hiçbiri, isteğe bağlıdır|Bunun dışındaki din eğitimi isteğe bağlıdır.
+ANY|24|İbadet, dinî ayin ve törenler hangi maddeye aykırı olmamak şartıyla serbesttir?|14|12|13|15|16|14. madde hakların kötüye kullanılmasını yasaklar.
+ANY|26|Anayasa hangisinin izin sistemine bağlanmasına engel olmadığını açıkça belirtir?|Televizyon yayını|Gazete çıkarmak|Kitap basmak|Basımevi kurmak|Dernek kurmak|Radyo, televizyon, sinema ve benzeri yayımlar için söylenir.
+ANY|28|Cumhuriyetin temel ilkelerine aykırı yayımdan mahkûm olan süreli yayını kim geçici olarak kapatabilir?|Mahkeme|Cumhuriyet savcısı|Vali|İçişleri Bakanı|Cumhurbaşkanı|Kapatma mahkeme kararıyla olur.
+ANY|32|Hangisi düzeltme ve cevap hakkının doğduğu hâllerden biridir?|Kişiyle ilgili gerçeğe aykırı yayın|Kişiden izinsiz haber yapılması|Haberin geç yayımlanması|Haberde kaynak gösterilmemesi|Haysiyet ve şerefe dokunulması da bu hakkı doğurur.
+ANY|33|Dernek kurma hürriyetiyle ilgili hangisi yanlıştır?|Devlet memurlarına sınırlama getirilemez|33. madde vakıflara da uygulanır|Kimse üye kalmaya zorlanamaz|Önceden izin alınmaz|Dernekler hâkim kararıyla kapatılabilir|Memurlara görevin gerektirdiği ölçüde kanunla sınırlama getirilebilir.
+AR|Sarf|Hangisi cemi teksirdir (kırık çoğul)?|لِجَان|مُوَظَّفُونَ|قَرَارَات|مُفَتِّشِينَ|شَهَادَات|Tekili لَجْنَة`
 };
