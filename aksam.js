@@ -28,5 +28,13 @@ ANY|26|Anayasa hangisinin izin sistemine bağlanmasına engel olmadığını aç
 ANY|28|Cumhuriyetin temel ilkelerine aykırı yayımdan mahkûm olan süreli yayını kim geçici olarak kapatabilir?|Mahkeme|Cumhuriyet savcısı|Vali|İçişleri Bakanı|Cumhurbaşkanı|Kapatma mahkeme kararıyla olur.
 ANY|32|Hangisi düzeltme ve cevap hakkının doğduğu hâllerden biridir?|Kişiyle ilgili gerçeğe aykırı yayın|Kişiden izinsiz haber yapılması|Haberin geç yayımlanması|Haberde kaynak gösterilmemesi|Haysiyet ve şerefe dokunulması da bu hakkı doğurur.
 ANY|33|Dernek kurma hürriyetiyle ilgili hangisi yanlıştır?|Devlet memurlarına sınırlama getirilemez|33. madde vakıflara da uygulanır|Kimse üye kalmaya zorlanamaz|Önceden izin alınmaz|Dernekler hâkim kararıyla kapatılabilir|Memurlara görevin gerektirdiği ölçüde kanunla sınırlama getirilebilir.
-AR|Sarf|Hangisi cemi teksirdir (kırık çoğul)?|لِجَان|مُوَظَّفُونَ|قَرَارَات|مُفَتِّشِينَ|شَهَادَات|Tekili لَجْنَة`
+AR|Sarf|Hangisi cemi teksirdir (kırık çoğul)?|لِجَان|مُوَظَّفُونَ|قَرَارَات|مُفَتِّشِينَ|شَهَادَات|Tekili لَجْنَة`,
+"2026-12-31": `
+ANY|40|İdare bir başvuruyu reddederken işleminde hangisini belirtmek zorundadır?|Başvurulacak kanun yolu, merci ve süresi|Kararı hazırlayan memurun sicili|Benzer başvurulara verilen kararlar|Bağlı olunan bakanlığın onayı|Yargılama giderlerinin tutarı|Devlet, işlemlerinde bunları göstermek zorundadır.
+ANY|38|Fiil işlendikten sonra cezası 2 yıldan 4 yıla çıkarılırsa hangisi doğrudur?|Fiilin işlendiği zamanki cezadan ağırı verilemez|Karar tarihindeki ceza uygulanır|İki cezanın ortalaması alınır|Fail artık cezalandırılamaz|Cezayı savcı seçer|Aleyhe kanun geçmişe yürümez.
+ANY|38|Vatandaşın yabancı ülkeye verilememesinin istisnası nedir?|Uluslararası Ceza Divanına taraf olmanın yükümlülükleri|Vatandaşın yazılı rızası|Cumhurbaşkanının onayı|Karşılıklılık şartı|Suçun yurt dışında işlenmesi|38. maddenin son fıkrası.
+ANY|40|Resmî görevlinin haksız işleminden doğan zarar nasıl karşılanır?|Devlet tazmin eder, görevliye rücu edebilir|Yalnızca görevli tazmin eder|Görevlinin amiri tazmin eder|Devlet tazmin eder, rücu edemez|Görevli ceza alırsa Devlet tazmin eder|Rücu hakkı saklıdır.
+ANY|46|Hangisi bedeli taksitle ödenebilecek kamulaştırmalardan değildir?|Kamu binası yapımı|Turizm|Kıyıların korunması|Yeni orman yetiştirilmesi|Büyük enerji ve sulama projeleri|Taksit en çok beş yıldır.
+ANY|43|Kıyıların hukuki durumu nedir?|Devletin hüküm ve tasarrufu altındadır|Belediyelerin mülkiyetindedir|Bitişik taşınmazın sahibine aittir|Özel mülkiyete konu olur|Turizm işletmelerine tahsislidir|Yararlanmada öncelikle kamu yararı gözetilir.
+AR|Nahiv|حَضَرَ الْمُوَظَّفَانِ ..... boşluğuna, sıfat olarak hangisi gelir?|الْجَدِيدَانِ|الْجَدِيدَيْنِ|الْجُدُدُ|الْجَدِيدُونَ|جَدِيدَانِ|Sıfat, mevsufuna irab, sayı ve belirlilikte uyar.`
 };
