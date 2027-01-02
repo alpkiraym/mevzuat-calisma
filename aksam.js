@@ -36,5 +36,13 @@ ANY|38|Vatandaşın yabancı ülkeye verilememesinin istisnası nedir?|Uluslarar
 ANY|40|Resmî görevlinin haksız işleminden doğan zarar nasıl karşılanır?|Devlet tazmin eder, görevliye rücu edebilir|Yalnızca görevli tazmin eder|Görevlinin amiri tazmin eder|Devlet tazmin eder, rücu edemez|Görevli ceza alırsa Devlet tazmin eder|Rücu hakkı saklıdır.
 ANY|46|Hangisi bedeli taksitle ödenebilecek kamulaştırmalardan değildir?|Kamu binası yapımı|Turizm|Kıyıların korunması|Yeni orman yetiştirilmesi|Büyük enerji ve sulama projeleri|Taksit en çok beş yıldır.
 ANY|43|Kıyıların hukuki durumu nedir?|Devletin hüküm ve tasarrufu altındadır|Belediyelerin mülkiyetindedir|Bitişik taşınmazın sahibine aittir|Özel mülkiyete konu olur|Turizm işletmelerine tahsislidir|Yararlanmada öncelikle kamu yararı gözetilir.
-AR|Nahiv|حَضَرَ الْمُوَظَّفَانِ ..... boşluğuna, sıfat olarak hangisi gelir?|الْجَدِيدَانِ|الْجَدِيدَيْنِ|الْجُدُدُ|الْجَدِيدُونَ|جَدِيدَانِ|Sıfat, mevsufuna irab, sayı ve belirlilikte uyar.`
+AR|Nahiv|حَضَرَ الْمُوَظَّفَانِ ..... boşluğuna, sıfat olarak hangisi gelir?|الْجَدِيدَانِ|الْجَدِيدَيْنِ|الْجُدُدُ|الْجَدِيدُونَ|جَدِيدَانِ|Sıfat, mevsufuna irab, sayı ve belirlilikte uyar.`,
+"2027-01-01": `
+ANY|51|Hangisi sendika kurma hakkının sınırlama sebeplerinden değildir?|İşverenin ekonomik çıkarı|Millî güvenlik|Kamu düzeni|Genel ahlak|Genel sağlık|Suç işlenmesinin önlenmesi ve başkalarının hakları da sayılır.
+ANY|53|Anayasa hangisini memurlara açıkça hak olarak tanır?|Toplu sözleşme|Grev|Lokavt|Toplu iş sözleşmesi|İş bırakma|Toplu iş sözleşmesi işçi ve işverenler içindir.
+ANY|56|Genel sağlık sigortası nasıl kurulabilir?|Kanunla|Cumhurbaşkanlığı kararnamesiyle|Yönetmelikle|Toplu sözleşmeyle|Sağlık Bakanlığı kararıyla|56. maddenin son fıkrası.
+ANY|62|Hangisi yurt dışında çalışan vatandaşlar için tedbir alınacak konulardan değildir?|Çalıştıkları ülkenin vatandaşlığına geçmeleri|Aile birliği|Çocuklarının eğitimi|Kültürel ihtiyaçları|Yurda dönüşlerinde yardım|Sosyal güvenlik ve anavatanla bağ da sayılır.
+ANY|54|Yüksek Hakem Kurulu kararları için hangisi doğrudur?|Kesindir ve toplu iş sözleşmesi hükmündedir|Danıştay onayıyla yürürlüğe girer|Tavsiye niteliğindedir|Tarafların kabulüne bağlıdır|Bir yıl sonra kalkar|54. madde.
+ANY|63|Özel mülkiyetteki kültür varlığı için hangisi doğrudur?|Sınırlama, yardım ve muafiyetler kanunla düzenlenir|Hiçbir sınırlama getirilemez|Kendiliğinden Devlete geçer|Sınırlamayı belediye belirler|Sahibine yardım yapılamaz|63. madde.
+AR|Nahiv|قَابَلْتُ مُفَتِّشًا ..... خِبْرَةٍ boşluğuna hangisi gelir?|ذَا|ذُو|ذِي|ذَاتَ|ذَوُو|Beş isim mansup olunca elif alır.`
 };
